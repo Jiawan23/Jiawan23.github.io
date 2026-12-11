@@ -1,0 +1,262 @@
+{
+  "title": "AI 新闻清单",
+  "canvas_id": "38510c72-3bcf-4e31-8e22-4069a7024387",
+  "page_url": "https://cursor.com/canvas/store-fe243b15-fc3d-474b-917b-f092815fc07d/38510c72-3bcf-4e31-8e22-4069a7024387",
+  "updated_at": "2026-12-11 06:50 (Asia/Shanghai)",
+  "coverage": "2026-12-08 至 2026-12-11",
+  "fields": [
+    "id",
+    "date",
+    "title",
+    "tag",
+    "importance",
+    "summary",
+    "source",
+    "url",
+    "note"
+  ],
+  "items": [
+    {
+      "id": "n20261211-01",
+      "date": "2026-12-11",
+      "title": "黄仁勋称英伟达将保留向区域云供应的 AI 系统所有权，以遏制芯片走私",
+      "tag": "算力",
+      "importance": "高",
+      "summary": "英伟达 CEO 黄仁勋在为美国众议院情报委员会闭门听证准备的发言中表示，将采用新的合规模式：向区域云服务商供应的 AI 系统在整个使用寿命内由英伟达保留所有权，并配合实地检查，以便掌握每套系统的位置和使用者；新模式率先适用于向区域云提供的 Vera Rubin 芯片。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "note": "发言稿称，若此前采用该模式，本可化解围绕 Megaspeed 的转售担忧。The Verge 于 UTC 12 月 10 日 21:28 发布，折合上海时间 12 月 11 日清晨。"
+    },
+    {
+      "id": "n20261211-02",
+      "date": "2026-12-11",
+      "title": "Anthropic 取消 Claude Duet 候补名单，在 150 多个国家正式推出",
+      "tag": "产品",
+      "importance": "高",
+      "summary": "Anthropic 宣布主动型工作 agent Claude Duet 结束研究预览、取消候补名单，面向 150 多个国家的 Pro、Max、Ultra 和 Team 订阅用户，在 iOS、Android、Mac 和网页端开放；Duet 默认运行 Claude Opus 5.5，自带云端电脑和浏览器，会主动查看邮件、日历并接手任务。",
+      "source": "Anthropic（Claude）",
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "note": "英国、欧洲经济区和瑞士暂未开放；企业版可申请私测。9to5Mac 报道时间为太平洋时间 12 月 10 日 10:39，折合上海时间 12 月 11 日凌晨。"
+    },
+    {
+      "id": "n20261211-03",
+      "date": "2026-12-11",
+      "title": "美国众议院未通过国防授权法案推进程序，芯片出口管制条款前景受阻",
+      "tag": "政策",
+      "importance": "中",
+      "summary": "美国众议院以 197 比 224 否决推进年度国防授权法案（NDAA）的程序性表决；该法案纳入 MATCH Act、AI Overwatch Act 和 Chip Security Act 的内容，拟加强对 AI 芯片、芯片制造设备和远程算力访问的出口管制，这些条款年内通过的希望因此下降，但并未彻底终结。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+      "note": "众议院可修改后再次表决，参议院也可推进自己的版本；本届国会 2027 年 1 月 3 日结束。CNBC 于美东 12 月 10 日 11:53 发布，折合上海时间 12 月 11 日凌晨。"
+    },
+    {
+      "id": "n20261210-02",
+      "date": "2026-12-10",
+      "title": "路透：DeepSeek 拟以约 2500 亿美元估值在上海科创板上市，争取 2 月初前提交申请",
+      "tag": "公司",
+      "importance": "高",
+      "summary": "路透援引两位知情人士报道，DeepSeek 计划在上海科创板 IPO 中寻求约 2500 亿美元估值，并争取在 2027 年 2 月 6 日农历新年前递交上市文件；该估值接近其 10 月融资后估值（超过 6000 亿元人民币，约 900 亿美元）的三倍。",
+      "source": "Reuters（The Hindu BusinessLine 转载）",
+      "url": "https://www.thehindubusinessline.com/markets/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say/article71800061.ece",
+      "note": "估值和时间表尚未最终确定，可能变化；DeepSeek 未回应置评。路透图片时间戳为 UTC 12 月 10 日 09:09，折合上海时间当日 17:09。"
+    },
+    {
+      "id": "n20261210-03",
+      "date": "2026-12-10",
+      "title": "英国上诉法院驳回 Getty Images 对 Stability AI 的版权上诉",
+      "tag": "政策",
+      "importance": "高",
+      "summary": "英格兰及威尔士上诉法院一致驳回 Getty Images 就二次版权侵权对 Stability AI 提起的上诉：电子传输的 Stable Diffusion 模型权重不是英国版权法中的“物品”，且权重不包含 Getty 作品的实质部分，因而不构成“侵权复制品”。",
+      "source": "Pinsent Masons",
+      "url": "https://www.pinsentmasons.com/out-law/news/getty-loses-appeal-over-ai-copyright-claims",
+      "note": "判决涉及在英国访问境外训练模型的情形，并非对 AI 训练版权问题的最终定论；Getty 呼吁英国政府要求 AI 开发者披露训练所用版权作品。判决 12 月 10 日英国时间 10:30 公布，折合上海时间 18:30。"
+    },
+    {
+      "id": "n20261210-04",
+      "date": "2026-12-10",
+      "title": "英国 AI Security Institute 发布首批三份前沿 AI 开发技术最佳实践草案",
+      "tag": "政策",
+      "importance": "中",
+      "summary": "英国 AI Security Institute 发布首批三份面向前沿 AI 开发的技术最佳实践草案，分别覆盖高风险内部部署的监控、AI 研发自动化与进展速度的透明度，以及高风险活动的风险记录；草案要求开发者提出可检验的安全主张、提供证据并接受独立核查。",
+      "source": "英国 AI Security Institute",
+      "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+      "note": "草案供讨论，不是最终规则，也不构成安全认证；路透称此举意在为英国首相下周在 G20 推动国际 AI 安全护栏造势。"
+    },
+    {
+      "id": "n20261210-05",
+      "date": "2026-12-10",
+      "title": "Nscale 因融资未落实暂停西弗吉尼亚 Monarch 数据中心建设",
+      "tag": "算力",
+      "importance": "中",
+      "summary": "英国 AI 数据中心开发商 Nscale 表示，正对西弗吉尼亚州 Monarch Compute Campus 进行“有管理的收缩”，预计因项目融资问题暂时停工；该园区首期约 1.38 吉瓦容量中约三分之一原计划供 Anthropic 使用。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "note": "Nscale 希望 2027 年第一季度完成新融资；英伟达在 10-Q 中也提到 neocloud 合作伙伴融资延迟。TechCrunch 于太平洋时间 12 月 10 日 6:58 发布，折合上海时间 22:58。"
+    },
+    {
+      "id": "n20261210-06",
+      "date": "2026-12-10",
+      "title": "Black Forest Labs 收购苏黎世机器人公司 mimic robotics，成立机器人部门",
+      "tag": "公司",
+      "importance": "中",
+      "summary": "Black Forest Labs 宣布收购苏黎世的全栈机器人学习公司 mimic robotics，加入的 60 多人将组成 Black Forest Labs Robotics 部门，为制造商部署端到端机器人系统，并通过开放权重、API 和企业方案向机器人开发者提供 FLUX world-action 模型。",
+      "source": "Black Forest Labs",
+      "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+      "note": "Tech.eu 称交易金额为九位数美元；官方博客未披露金额，也未注明具体发布时间，按博客日期记为 12 月 10 日。"
+    },
+    {
+      "id": "n20261210-01",
+      "date": "2026-12-10",
+      "title": "英伟达补交延迟的季度报告，披露遭 SEC、司法部和商务部调查，黄仁勋年薪降至 1 美元",
+      "tag": "公司",
+      "importance": "高",
+      "summary": "英伟达补交延迟多日的 10-Q，披露 SEC、司法部和商务部正调查其与 Megaspeed 等客户的关系、出口管制合规及 CEO 黄仁勋的相关行为；同日 8-K 显示黄仁勋复职后年薪降为 1 美元。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+      "note": "美东 12 月 9 日 16:42 发布，折合上海时间 12 月 10 日清晨。"
+    },
+    {
+      "id": "n20261209-01",
+      "date": "2026-12-09",
+      "title": "Google 向各类规模企业全球开放 Gemini agent，管理员可选接入 Claude 模型",
+      "tag": "产品",
+      "importance": "高",
+      "summary": "Google Cloud 宣布 Gemini agent 面向从中小企业到大型企业全球推出，覆盖 Workspace、网页、移动端和命令行；管理员现在可选择接入 Claude Opus 5.5 和 Sonnet 5.5，OpenAI 模型下周以预览形式加入。",
+      "source": "Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+      "note": "分阶段推出，Enterprise Starter、教育和个人账户暂不包含。"
+    },
+    {
+      "id": "n20261209-02",
+      "date": "2026-12-09",
+      "title": "报道称 CIA 向 OpenAI、Anthropic、Google 等美国 AI 公司分享有关中国 AI 的绝密情报",
+      "tag": "政策",
+      "importance": "高",
+      "summary": "《华盛顿邮报》援引官员报道，CIA 新设内部单位，向 OpenAI、Anthropic、Google、Meta 和 xAI 通报有关中国 AI 进展与间谍威胁的绝密经济情报，国会已获告知；这打破了美国长期不向私营企业分享情报的惯例。",
+      "source": "Washington Post（Fox News 转述）",
+      "url": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/",
+      "note": "邮报原文需订阅，细节经 Fox News 核实：https://www.foxnews.com/politics/cia-sharing-top-secret-china-intel-american-ai-giants-major-policy-shift ；按上海时间记为 12 月 9 日。"
+    },
+    {
+      "id": "n20261209-03",
+      "date": "2026-12-09",
+      "title": "阿里巴巴成立企业 AI 事业部，整合千问办公、钉钉、Qoder 和瓴羊",
+      "tag": "公司",
+      "importance": "中",
+      "summary": "阿里在 ATH 业务集团下成立企业 AI 事业部，整合四个团队及其企业软件产品，为企业客户提供统一的 AI 办公方案，加码与字节、腾讯在企业 agent 上的竞争。",
+      "source": "财新（Caixin Global）",
+      "url": "https://www.caixinglobal.com/2026-12-09/alibaba-forms-enterprise-ai-division-to-unify-workplace-products-102513658.html",
+      "note": ""
+    },
+    {
+      "id": "n20261209-04",
+      "date": "2026-12-09",
+      "title": "Google AI Ultra 个人订阅可在 7 款第三方编程 agent 中试用 Gemini 4",
+      "tag": "产品",
+      "importance": "中",
+      "summary": "Google 启动截至 2027 年 1 月 9 日的试点：个人 AI Ultra 订阅者可在 Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode、Pi 中使用一份独立月度额度调用 Gemini 4 系列模型，不额外收费，也不占用 Antigravity 和 Gemini 应用的额度。",
+      "source": "Google Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "note": "仅限个人订阅者和家庭方案管理员，Pro、Workspace 等不适用；适用免费 API 条款，代码上下文可能被用于改进模型。"
+    },
+    {
+      "id": "n20261209-05",
+      "date": "2026-12-09",
+      "title": "OpenAI 与 Moonshot 为 ChatGPT 推出暴力风险早期干预措施",
+      "tag": "安全",
+      "importance": "中",
+      "summary": "OpenAI 与在线安全机构 Moonshot 合作，为全球 ChatGPT 个人账户逐步加入分级干预：对话出现严重暴力或伤人风险时先警告，风险持续则可能结束对话，多次之后可能暂停账号 24 小时。",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "note": ""
+    },
+    {
+      "id": "n20261209-06",
+      "date": "2026-12-09",
+      "title": "OpenAI 公布 ChatGPT 与 Codex 单次查询的用电和用水估算",
+      "tag": "算力",
+      "importance": "中",
+      "summary": "OpenAI 基于 2026 年 7 月的真实请求和数据中心记录估算，单次查询用电量中位数 0.33 瓦时、平均值 2.9 瓦时，数据中心现场用水中位数 0.002 毫升；范围不含 API 流量、模型训练和硬件制造。",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "note": "OpenAI 自家估算，未公布总用量。"
+    },
+    {
+      "id": "n20261208-01",
+      "date": "2026-12-08",
+      "title": "微软发布《AI Safety Can't Wait》白皮书，呼吁 2027 年上半年通过全面 AI 安全立法",
+      "tag": "政策",
+      "importance": "高",
+      "summary": "微软总裁 Brad Smith 发布白皮书，呼吁美国国会在 2027 年上半年通过全面 AI 安全立法，建议为最危险的 AI 能力设法律边界、要求前沿模型发布前接受政府评估，并让云服务商核实获取前沿算力的客户身份。",
+      "source": "Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "note": ""
+    },
+    {
+      "id": "n20261208-02",
+      "date": "2026-12-08",
+      "title": "《纽约时报》起诉 SpaceX，指控 Grok 未经许可使用其报道",
+      "tag": "公司",
+      "importance": "高",
+      "summary": "《纽约时报》在旧金山联邦法院起诉马斯克旗下 SpaceX，称 Grok 会逐字输出或近似改写该报文章（含付费墙内容），分流读者、损害订阅收入，请求赔偿、禁令并销毁相关模型和训练数据。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "note": "诉状于美东 12 月 7 日（周一）提交。"
+    },
+    {
+      "id": "n20261208-03",
+      "date": "2026-12-08",
+      "title": "Anthropic 更新使用政策，禁止用 Claude 开发破解常用密码技术的方法",
+      "tag": "安全",
+      "importance": "高",
+      "summary": "Anthropic 扩大网络安全防护并更新使用政策，禁止使用 Claude 开发或改进破解现实系统中广泛使用的密码技术的方法；新防护已在 Opus 5.5、Fable 5.2、Mythos 5.2 上线，公司承认可能误拦部分合规研究。",
+      "source": "Anthropic（Claude 更新日志）",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "note": "背景是此前报道的 AI 发现椭圆曲线密码弱点一事。"
+    },
+    {
+      "id": "n20261208-04",
+      "date": "2026-12-08",
+      "title": "美国司法部追加起诉，指控三人协助 Megaspeed 等将含英伟达技术的服务器转运中国",
+      "tag": "算力",
+      "importance": "高",
+      "summary": "司法部公布追加起诉书，指控被告共谋将集成英伟达技术的高性能服务器违反出口管制转运至中国，其中包括代表 Megaspeed 及其客户下单；与英伟达 10-Q 中披露的调查相互关联。",
+      "source": "美国司法部",
+      "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+      "note": "起诉书中的指控尚未经法院认定。"
+    },
+    {
+      "id": "n20261208-05",
+      "date": "2026-12-08",
+      "title": "字节跳动启动近年最大组织调整，CEO 梁汝波兼任 Seed 大模型负责人",
+      "tag": "公司",
+      "importance": "高",
+      "summary": "字节跳动 12 月 8 日宣布组织调整，梁汝波兼任大模型部门 Seed Model 负责人，基础模型、多模态模型、数据和评测团队直接向他汇报，并新设 AI 业务孵化团队，目标是加快追赶美国领先模型。",
+      "source": "联合早报",
+      "url": "https://www.zaobao.com.sg/en/news/china/bytedance-launches-biggest-overhaul-years-ceo-liang-rubo-takes-charge-ai-models",
+      "note": ""
+    },
+    {
+      "id": "n20261208-06",
+      "date": "2026-12-08",
+      "title": "Google 发布图像模型 Nano Banana 3，支持对象级编辑和透明背景",
+      "tag": "产品",
+      "importance": "中",
+      "summary": "Google DeepMind 发布图像模型 Nano Banana 3，可单独选中并编辑图中对象而其余画面不变，支持透明背景、角色一致性和多轮编辑，已在 Gemini 应用、AI Studio / Gemini API、Flow 等上线。",
+      "source": "Google Blog",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "note": ""
+    },
+    {
+      "id": "n20261208-07",
+      "date": "2026-12-08",
+      "title": "Meta 发布小模型 Muse Ember 1.1，称单任务成本约为前代一半",
+      "tag": "产品",
+      "importance": "中",
+      "summary": "Meta 发布 Muse Ember 1.1，称其在 agent、编程和多模态任务上优于前代，单任务成本约减半（Artificial Analysis 指数上每任务 0.077 美元对 0.116 美元），已在 Muse Code 和 Meta Model API 上线。",
+      "source": "Meta AI",
+      "url": "https://research.meta.ai/blog/muse-ember-1-1",
+      "note": "成本与跑分对比为 Meta 自家数据。"
+    }
+  ]
+}
