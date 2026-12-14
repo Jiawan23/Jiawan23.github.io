@@ -2,8 +2,8 @@
   "title": "AI 新闻清单",
   "canvas_id": "38510c72-3bcf-4e31-8e22-4069a7024387",
   "page_url": "https://cursor.com/canvas/store-fe243b15-fc3d-474b-917b-f092815fc07d/38510c72-3bcf-4e31-8e22-4069a7024387",
-  "updated_at": "2026-12-11 06:50 (Asia/Shanghai)",
-  "coverage": "2026-12-08 至 2026-12-11",
+  "updated_at": "2026-12-14 06:58 (Asia/Shanghai)",
+  "coverage": "2026-12-08 至 2026-12-14",
   "fields": [
     "id",
     "date",
@@ -16,6 +16,127 @@
     "note"
   ],
   "items": [
+    {
+      "id": "n20261214-01",
+      "date": "2026-12-14",
+      "title": "《华尔街日报》：美国国会推进要求先进 AI 芯片具备位置追踪能力的 Chip Security Act",
+      "tag": "政策",
+      "importance": "中",
+      "summary": "《华尔街日报》报道，受出口管制的英伟达芯片流入中国的事件推动下，美国国会正推进两党法案 Chip Security Act，要求商务部规定先进 AI 芯片采用追踪技术，以便发现被转移的芯片；共同提案人 Bill Huizenga 表示，议员们打算把该法案并入年底的国防授权法案。",
+      "source": "The Wall Street Journal（Tiger Brokers 转载）",
+      "url": "https://www.itiger.com/news/2691567670",
+      "note": "法案不强制采用基于信号往返时延的定位方案；此前 12 月 11 日众议院程序性表决未通过 NDAA，国防法案最终形态仍在变化。寻求阿尔法转述时间为美东 12 月 13 日 15:24，折合上海时间 12 月 14 日 04:24。"
+    },
+    {
+      "id": "n20261213-01",
+      "date": "2026-12-13",
+      "title": "《华尔街日报》：OpenAI 11 月多数营收目标未达成，企业业务营收比目标低 42%",
+      "tag": "公司",
+      "importance": "高",
+      "summary": "《华尔街日报》报道，OpenAI 11 月多数营收目标未达成，企业产品销售额比目标低 42%，消费者订阅和大广告主支出也未达标；企业客户销售额环比仅增长约 1%，消费者业务增长 6%，GitHub、Jane Street、OpenRouter 等重点客户的支出明显下降。",
+      "source": "TechCrunch（转述 Wall Street Journal）",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "note": "报道认为原因可能包括年内降价和 GPT-6.2 发布反响平淡，OpenAI 寄望 GPT-6.3 Astra 扭转。TechCrunch 于太平洋时间 12 月 12 日 9:27 发布，折合上海时间 12 月 13 日 01:27。"
+    },
+    {
+      "id": "n20261213-02",
+      "date": "2026-12-13",
+      "title": "Meta 自 12 月 14 日起在多数市场限制 WhatsApp 上的第三方通用 AI 助手",
+      "tag": "公司",
+      "importance": "中",
+      "summary": "Meta 对 WhatsApp 上第三方通用 AI 助手的限制自 12 月 14 日起在美国、印度和多数其他国家生效，Instinct 等第三方 agent 将停止在 WhatsApp 上运行，而 Meta 自家的 Muse 不受影响；欧洲经济区、巴西和土耳其因当地监管介入暂为例外，欧盟委员会此前要求 Meta 在反垄断调查结束前恢复竞争对手的访问。",
+      "source": "Notebookcheck",
+      "url": "https://www.notebookcheck.net/WhatsApp-drops-rival-AI-agents-on-December-14-except-in-Europe.1476825.0.html",
+      "note": "英国 CMA 12 月 9 日已就此对 Meta 展开调查，并表示考虑采取临时措施；Meta 正就欧盟委员会的命令向欧盟普通法院提出异议。"
+    },
+    {
+      "id": "n20261213-03",
+      "date": "2026-12-13",
+      "title": "福布斯：Google 据报暂停与数据标注公司 Mercor 的合作",
+      "tag": "公司",
+      "importance": "中",
+      "summary": "福布斯报道，Google 这一 Mercor 的大客户之一已暂停与该 AI 数据标注公司的合作，消息人士称此决定与 Mercor 在华业务无关；此前竞争对手 Micro1 指控中国 AI 公司通过蒸馏美国模型和购买美国供应商的专家数据缩小差距，Mercor CEO 否认相关指控。",
+      "source": "TechCrunch（转述 Forbes）",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "note": "Google 发言人拒绝置评，暂停原因未获证实。《经济学人》此前报道 Mercor 正逐步结束在华业务。TechCrunch 于太平洋时间 12 月 12 日 12:50 发布，折合上海时间 12 月 13 日 04:50。"
+    },
+    {
+      "id": "n20261212-01",
+      "date": "2026-12-12",
+      "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra，首次原生理解音频和视频，新增持续模式",
+      "tag": "产品",
+      "importance": "高",
+      "summary": "OpenAI 发布新旗舰模型 GPT-6.3 Astra，称其在编程、视觉设计和专业工作上达到新水平，首次能直接处理声音和视频中的动作；在 Codex 和 Responses API 中新增持续模式，可围绕单个请求独立工作数小时、有时超过一天。Plus、Pro、Business 用户的 GPT-6.3 Astra 用量提高到 GPT-6.2 Astra 的 3 倍，API 标准与快速模式速度提升 25%。",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "note": "面向 ChatGPT 和 Codex 的 Plus、Pro、Business、Edu、Enterprise 用户推出，API 型号 gpt-6.3-astra。CNBC 报道时间为美东 12 月 11 日 14:00，折合上海时间 12 月 12 日 03:00。跑分与成本对比为 OpenAI 自家数据。"
+    },
+    {
+      "id": "n20261212-02",
+      "date": "2026-12-12",
+      "title": "加州州长 Newsom 签署行政令，要求州机构为 AI 紧急关停和限制递归自我改进做准备",
+      "tag": "政策",
+      "importance": "高",
+      "summary": "加州州长 Gavin Newsom 签署行政令，要求州机构为落实拟议中的 AI 安全新规提前准备：制定包括危险 AI 紧急关停程序在内的风险控制指引，界定 AI 开发者应向州政府披露的递归自我改进（RSI）相关指标，并加强州政府系统加密、更新应对 AI 和量子攻击的密码标准。",
+      "source": "加州州长办公室",
+      "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+      "note": "行政令本身不赋予加州关停模型或要求开发者报告的权力，相关权限取决于州议会正在审议的法案。州长办公室标注日期为 12 月 11 日（美国时间）。"
+    },
+    {
+      "id": "n20261212-03",
+      "date": "2026-12-12",
+      "title": "特朗普签署 NSPM-19，要求联邦机构用 AI 加强网络安全",
+      "tag": "政策",
+      "importance": "中",
+      "summary": "美国总统特朗普签署国家安全总统备忘录 NSPM-19《超级智能时代加强美国网络安全》，要求联邦文职机构在 30 天内建立面向互联网的 IT 和 OT 系统清单，90 天内完成风险评估并按风险优先级修复漏洞或移除不必要的互联网暴露，并在授权、适当且有效的情况下使用 AI 模型和 AI 工具。",
+      "source": "白宫",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+      "note": "白宫标注日期为 12 月 11 日（美国时间）。"
+    },
+    {
+      "id": "n20261212-04",
+      "date": "2026-12-12",
+      "title": "Business Insider：OpenAI 据悉希望最早在 2027 年初上市",
+      "tag": "公司",
+      "importance": "中",
+      "summary": "Business Insider 援引知情人士报道，OpenAI 正私下告诉 IPO 业内人士，希望尽早做好准备，目标最早在 2027 年初上市；上市募资规模和估值尚未确定，但报道称其上市估值需要超过最近一轮融资的 1.25 万亿美元才能让投资者满意。",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12",
+      "note": "OpenAI 拒绝置评。报道发布于 UTC 12 月 11 日 22:01，折合上海时间 12 月 12 日 06:01。"
+    },
+    {
+      "id": "n20261212-05",
+      "date": "2026-12-12",
+      "title": "OpenAI 确认与 Jony Ive 合作的消费硬件不会在 2026 年亮相，推迟到 2027 年",
+      "tag": "公司",
+      "importance": "中",
+      "summary": "OpenAI 向 Fortune 确认，不再按原计划在 2026 年首次展示与前苹果首席设计师 Jony Ive 合作开发的消费硬件设备，将推迟到 2027 年；CEO Sam Altman 在 GPT-6.3 Astra 发布会上请媒体不要报道可能出现的泄密。",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/",
+      "note": "设备形态未公布，彭博此前报道其为类似冰球形状的家用音箱。Fortune 于美东 12 月 11 日 19:17 发布，折合上海时间 12 月 12 日 08:17。"
+    },
+    {
+      "id": "n20261212-06",
+      "date": "2026-12-12",
+      "title": "227 名密码学研究人员联名呼吁 Anthropic 和 OpenAI 调整对密码学研究的模型使用限制",
+      "tag": "安全",
+      "importance": "中",
+      "summary": "227 名密码学研究者发布公开信，呼吁 Anthropic 和 OpenAI 改变做法，在防止滥用的有限防护下让密码学界使用最先进的模型；公开信认为，查找漏洞对设计安全密码和保护依赖密码的系统至关重要，而限制防御方的措施可能让攻击者占优。签署者包括 Dan Boneh、Bruce Schneier 等。",
+      "source": "密码学研究人员公开信",
+      "url": "https://cryptography-letter.ai/",
+      "note": "公开信标注日期为 12 月 11 日；背景是两家公司此前因 AI 发现密码学弱点而收紧相关用途。"
+    },
+    {
+      "id": "n20261212-07",
+      "date": "2026-12-12",
+      "title": "华为举办 2026 昇腾开源软件大会，MiniMax、Kimi、DeepSeek 等公布昇腾适配进展",
+      "tag": "算力",
+      "importance": "中",
+      "summary": "12 月 12 日 2026 昇腾开源软件大会在北京举行，华为表示昇腾将支撑下一代 10T 级模型预训练，并联合开放原子开源基金会等发起 AI 开源开放生态共建倡议；MiniMax 称 M4 与昇腾联合研发的技术将单 Token KV 容量降低 4 倍，Kimi K3.1 Pro 已在昇腾超节点完成 0Day 适配，昇腾发言人称与 DeepSeek 的合作已覆盖训练到推理全链路。",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/041/126.htm",
+      "note": "性能数据为企业口径。另见 IT之家对昇腾发言人的采访：https://www.ithome.com/1/041/169.htm"
+    },
     {
       "id": "n20261211-01",
       "date": "2026-12-11",
@@ -37,6 +158,17 @@
       "source": "Anthropic（Claude）",
       "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
       "note": "英国、欧洲经济区和瑞士暂未开放；企业版可申请私测。9to5Mac 报道时间为太平洋时间 12 月 10 日 10:39，折合上海时间 12 月 11 日凌晨。"
+    },
+    {
+      "id": "n20261211-04",
+      "date": "2026-12-11",
+      "title": "路透：OpenAI 在中国大陆设立首家子公司，用于供应链业务",
+      "tag": "公司",
+      "importance": "中",
+      "summary": "路透报道，OpenAI 在中国大陆设立首家子公司傲联（上海）供应链管理有限公司，发言人称该子公司用于支持供应链业务，因为开发消费硬件需要从中国供应商采购部分专用零部件；该公司 10 月 12 日在上海自贸区注册，登记业务包括软件开发、工业设计和电子产品销售。",
+      "source": "Reuters（Investing.com 转载）",
+      "url": "https://www.investing.com/news/stock-market-news/openai-sets-up-first-mainland-china-subsidiary-5081419",
+      "note": "ChatGPT 和 OpenAI 模型仍不向中国大陆和香港用户正式开放。财经周五（12 月 11 日）援引工商登记报道此事。"
     },
     {
       "id": "n20261211-03",
@@ -72,6 +204,17 @@
       "note": "判决涉及在英国访问境外训练模型的情形，并非对 AI 训练版权问题的最终定论；Getty 呼吁英国政府要求 AI 开发者披露训练所用版权作品。判决 12 月 10 日英国时间 10:30 公布，折合上海时间 18:30。"
     },
     {
+      "id": "n20261210-01",
+      "date": "2026-12-10",
+      "title": "英伟达补交延迟的季度报告，披露遭 SEC、司法部和商务部调查，黄仁勋年薪降至 1 美元",
+      "tag": "公司",
+      "importance": "高",
+      "summary": "英伟达补交延迟多日的 10-Q，披露 SEC、司法部和商务部正调查其与 Megaspeed 等客户的关系、出口管制合规及 CEO 黄仁勋的相关行为；同日 8-K 显示黄仁勋复职后年薪降为 1 美元。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+      "note": "美东 12 月 9 日 16:42 发布，折合上海时间 12 月 10 日清晨。"
+    },
+    {
       "id": "n20261210-04",
       "date": "2026-12-10",
       "title": "英国 AI Security Institute 发布首批三份前沿 AI 开发技术最佳实践草案",
@@ -103,17 +246,6 @@
       "source": "Black Forest Labs",
       "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
       "note": "Tech.eu 称交易金额为九位数美元；官方博客未披露金额，也未注明具体发布时间，按博客日期记为 12 月 10 日。"
-    },
-    {
-      "id": "n20261210-01",
-      "date": "2026-12-10",
-      "title": "英伟达补交延迟的季度报告，披露遭 SEC、司法部和商务部调查，黄仁勋年薪降至 1 美元",
-      "tag": "公司",
-      "importance": "高",
-      "summary": "英伟达补交延迟多日的 10-Q，披露 SEC、司法部和商务部正调查其与 Megaspeed 等客户的关系、出口管制合规及 CEO 黄仁勋的相关行为；同日 8-K 显示黄仁勋复职后年薪降为 1 美元。",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
-      "note": "美东 12 月 9 日 16:42 发布，折合上海时间 12 月 10 日清晨。"
     },
     {
       "id": "n20261209-01",
