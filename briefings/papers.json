@@ -1,8 +1,139 @@
 {
-  "updated_at": "2026-12-12T09:30:34+08:00",
+  "updated_at": "2026-12-15T07:20:00+08:00",
   "timezone": "Asia/Shanghai",
-  "source_note": "Verified from arXiv abs pages, ACL Anthology, PMLR, RSS 2025 site, conference comments, and COLM 2025 accepted-papers page (2026-12-12). Institutions marked 未核实 when not clearly listed. Prior entries retained; added papers listed in the Friday 11 December 2026 arXiv announcement. Saturday 2026-12-12 status tracking verified publication/acceptance for Video2Code (EMNLP 2026), UIBenchKit (ASE 2026), Code2World (NeurIPS 2026), CoAct-1 (ICLR 2026), Magma (CVPR 2025), pi0.5 (CoRL 2025 / PMLR 305), M2-Coder (ICML 2026), and Beyond NL2Code (TMLR August 2026).",
+  "source_note": "Verified from arXiv abs pages, ACL Anthology, PMLR, RSS 2025 site, conference comments, and COLM 2025 accepted-papers page (2026-12-12). Institutions marked 未核实 when not clearly listed. Prior entries retained; added papers listed in the Friday 11 December 2026 arXiv announcement. Saturday 2026-12-12 status tracking verified publication/acceptance for Video2Code (EMNLP 2026), UIBenchKit (ASE 2026), Code2World (NeurIPS 2026), CoAct-1 (ICLR 2026), Magma (CVPR 2025), pi0.5 (CoRL 2025 / PMLR 305), M2-Coder (ICML 2026), and Beyond NL2Code (TMLR August 2026). 2026-12-15: added 6 papers listed in the Monday 14 December 2026 arXiv announcement (posted 2026-12-11): SCHetch, LedgerSVG, GenByCode, DraftCAD-Bench (核心); DashWorld, CoWISE (启发). Verified from arXiv abs pages and PDF first pages.",
   "papers": [
+    {
+      "id": "schetch-pcb-schematic",
+      "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+      "date": "2026-12-11",
+      "date_display": "2026-12-11（预印本挂出；2026-12-14 arXiv 公告列出）",
+      "date_kind": "preprint_posted",
+      "status": "预印本",
+      "venue": "预印本（arXiv）",
+      "authors": "Qinpei Luo, Ruichun Ma, Xinyu Zhang, Lili Qiu",
+      "institutions": "University of California San Diego, Microsoft Research Asia, The University of Texas at Austin",
+      "domain": "核心",
+      "tags": [
+        "核心",
+        "图示到代码",
+        "视觉到代码",
+        "基准评测",
+        "PCB 原理图"
+      ],
+      "abstract_zh": "视觉语言模型（VLM）在视觉理解方面已取得可喜进展，但它们能否理解复杂的视觉制品并构建实用的工程设计，仍缺乏探索。我们提出 SCHetch，一个从图像出发、可验证的印刷电路板（PCB）原理图重建基准，包含来自真实硬件设计的 2,171 个样本。从图像重建 PCB 原理图制品需要同时具备多种能力：模型首先必须识别参考图像中的数百个视觉元素，包括电路符号、网络标签和连线；然后推理这些元素之间的关系；再生成结构化的 Python 代码，产出原生 KiCad 原理图设计，从而完成端到端的工程流程。我们在 SCHetch 上从符号检索、电气规则符合性、布局重叠和网表准确性等方面评估了 13 个代表性 VLM。结果表明，即使最强的模型也难以忠实再现电路连接。最佳模型 GPT-6-Astra 在检索模式重建中的平均网表 Jaccard 仅为 51.9%。我们发现错误出现在重建流程的多个步骤中。这些发现凸显了复杂工程任务需要组合多种 VLM 能力，并为这些能力提供了一个具有挑战性的端到端测试。",
+      "notes": "图示到代码的工程图方向：输入 PCB 原理图图像，输出生成原生 KiCad 原理图的 Python 代码，并以网表连接关系等可执行/可验证指标评估。作者结论：最强模型也难以忠实还原电路连接，错误分布在识别、关系推理和代码生成多个环节。可与清单中的图表到代码、Sketch2TikZ 对照，观察「视觉元素—关系—可执行代码」这条链路在连接关系密集的工程图上的难点。",
+      "url": "https://arxiv.org/abs/2612.19037"
+    },
+    {
+      "id": "ledgersvg",
+      "title": "LedgerSVG: Requirement-Ledger Evaluation for Broad-Coverage SVG Generation and Stateful Editing",
+      "date": "2026-12-11",
+      "date_display": "2026-12-11（预印本挂出；2026-12-14 arXiv 公告列出）",
+      "date_kind": "preprint_posted",
+      "status": "预印本",
+      "venue": "预印本（arXiv）",
+      "authors": "Minrui Huang, Miuyi Chan, Jiaxin Li, Zhimeng Zhang, Haiyang Sun, Wenyou Yi, Hao Chen, Zhou Zhao",
+      "institutions": "浙江大学, 暨南大学",
+      "domain": "核心",
+      "tags": [
+        "核心",
+        "代码到视觉",
+        "图像到代码",
+        "SVG",
+        "基准评测"
+      ],
+      "abstract_zh": "多模态大语言模型可以从文本或图像生成可缩放矢量图形（SVG），并编辑已有设计。然而在真实的设计工作中，每条新指令都必须在不破坏已有设计或先前请求的前提下执行。当前的 SVG 基准聚焦于图标和单轮任务，其相似度指标和整体分数可能掩盖未满足的需求。因此，模型能否在满足新请求的同时保留先前的请求，仍不清楚。为填补这一空白，我们提出 LedgerSVG：该基准包含来自六个类别的 168 个源设计、600 个测试任务和 2,840 个原子目标，覆盖五个任务单元，其中包括在模型自身输出上进行的顺序编辑。评分遵循一份需求账本：只有当提交满足每一个当前目标，并保留每一个此前已满足且仍然有效的需求时，才予以接受。为了降低评估成本，我们把经过人工验证的教师评审模型蒸馏为一个用于单请求任务的 4B 学生模型。在 20 种方法上，我们发现即使最强的前沿模型也会在相当一部分请求上失败，参数量最高达 31B 的开放权重模型明显落后，而且很少有顺序编辑轨迹能通过每一步。此外，自我修订常常破坏已被接受的草稿。作为概念验证，我们在教师审核下将该学生模型用作强化学习的奖励，在 Qwen3.8-27B 上取得了小幅提升。通过构建这一以需求为依据的基准，我们为评估和改进 SVG 模型在遵循指令的同时保留已有设计的能力提供了测试平台。代码、数据和 4B 学生评审模型将在论文录用后发布。",
+      "notes": "代码到视觉 / 图像到 SVG：覆盖 Text2SVG、Image2SVG、单次编辑、复合编辑和在模型自身输出上的多轮顺序编辑。作者结论：前沿模型仍有大量请求失败；顺序编辑中早期错误会累积；自我修订常常破坏已接受的草稿。可与清单中的 SVG-Scope、Qwen-SVG、Who Drew That Pixel? 对照，关注「按需求逐条核对」而非整体相似度的评估方式。",
+      "url": "https://arxiv.org/abs/2612.18432"
+    },
+    {
+      "id": "genbycode-easelbench",
+      "title": "GenByCode: Can Coding Agents Do the Job of Image Generation Models?",
+      "date": "2026-12-11",
+      "date_display": "2026-12-11（预印本挂出；2026-12-14 arXiv 公告列出）",
+      "date_kind": "preprint_posted",
+      "status": "预印本",
+      "venue": "预印本（arXiv）",
+      "authors": "Tianqi You, Yueyang Ding, Hongmin Zhan, Qiang Zhang, Lifeng Chen, Sen Tao, Jiawei Liu, Zheng-Jun Zha",
+      "institutions": "中国科学技术大学, 美国佐治亚大学, 中国科学院大学",
+      "domain": "核心",
+      "tags": [
+        "核心",
+        "代码到视觉",
+        "智能体",
+        "图像生成",
+        "基准评测"
+      ],
+      "abstract_zh": "近期工作探索了编码智能体用于程序化图像生成的潜力，这种创作过程可被检查。然而，先前的程序化绘图基准聚焦于结构化图形（如图标、图示、图表和三维场景），并使用特定格式的指标进行评估。因此，它们无法直接把编码智能体与图像生成模型（IGM）进行比较，编码智能体能否在开放式、高质量的图像合成上接手 IGM 的工作，以及其优势与局限何在，仍是未解问题。本文提出 EaselBench，一个包含 1,000 个任务的基准，在统一框架内评估编码智能体和 IGM。其任务覆盖多种场景，从图标、信息图到海报和照片级真实图像，并从单轮创作延伸到多轮编辑链。编码智能体通过 harness 进行绘制，而现有的编码 harness 主要面向软件工程而非图像创作。因此，我们提出 DrawTrace，一个用于程序化图像生成的 harness，它结合了绘图表示的自适应选择与组合、面向中间证据的按需多模态记忆，以及由独立视觉评审引导的基于渲染的修订（Render-Grounded Revision）。值得注意的是，在 GPT-6.1 Sol 上，DrawTrace 相比 Codex 将 token 用量降低了 76.3%，同时将总体分数提高了 1.78%。我们对 10 个多模态大模型和 3 个 IGM 的全面评估得出了明确结论：部分编码智能体在信息图和类屏幕视觉内容上优于 Seedream，但在艺术和摄影图像上落后于它，其中美学质量的差距最大，而且编码智能体的成本通常远高于 IGM。总体而言，编码智能体在总体质量和生成成本上落后于 IGM，但其在信息图和长程编辑上的优势，促使人们进一步探索混合式图像生成系统。",
+      "notes": "代码到视觉：让编码智能体以程序方式生成图像，并在统一基准上与图像生成模型直接比较。作者结论：编码智能体擅长信息图和类屏幕视觉内容以及长程编辑，但在艺术、摄影图像的美学质量和成本上落后于图像生成模型。与清单中的 Code-based Image Generation、Code as Pixels、Nemotron Pixel-as-Code 同属代码生成视觉内容的路线。",
+      "url": "https://arxiv.org/abs/2612.18142"
+    },
+    {
+      "id": "draftcad-bench",
+      "title": "DraftCAD-Bench: Every Drawing Counts in Parametric CAD Generation",
+      "date": "2026-12-11",
+      "date_display": "2026-12-11（预印本挂出；2026-12-14 arXiv 公告列出）",
+      "date_kind": "preprint_posted",
+      "status": "预印本",
+      "venue": "预印本（arXiv）",
+      "authors": "Heng Meng, Zhaoyang Xi, Liang Wang, Zekai Xiang, Qishan Zhang, Jin Liu, Pingyi Zhou, Litao Chen, Yongqiang Tang",
+      "institutions": "武汉大学计算机学院, BitInf 空间设计智能实验室, 南京工业大学计算机与信息工程学院, 中国科学院自动化研究所多模态人工智能系统全国重点实验室",
+      "domain": "核心",
+      "tags": [
+        "核心",
+        "图示到代码",
+        "视觉到代码",
+        "CAD",
+        "基准评测"
+      ],
+      "abstract_zh": "把多视图、带尺寸标注的工程图转换为参数化计算机辅助设计（CAD）程序，并通过执行该程序构建三维零件，可以使工业设计档案变得可执行、可编辑。我们提出 DraftCAD-Bench：从 114,049 个经授权的工业源文件中筛选 10,000 个候选，得到 9,512 个经过验证的三元组；每个三元组把一张图纸、专家编写的 build123d（一个开源 Python CAD 库）程序，以及预先存在的参考 STEP 几何（一种与厂商无关的三维交换格式）配对；每个参考程序都可以执行。按照我们的评估协议，只有当预测程序能够运行、导出有效几何，并且预测实体与参考实体之间的体积重叠（交并比，IoU）超过阈值时，该样本才算解决；在任一阶段失败的图纸仍计入分母。在一次尝试的设定下，有效几何覆盖率和有效输出上的平均 IoU 在 36 个可比较的系统对中有 21 个给出相反的排序。在执行之前，DimF1 衡量专家程序与生成程序之间的数值一致性，而一个在另外 2,000 个专家程序上拟合、并在评估前冻结的计划分数则追踪构造结构。执行记录可以指出程序在何处停止。在首次尝试中通过两项代码级检查的 647 个 build123d 输出里，有 243 个（37.6%）执行失败；在最多三次尝试的情况下，仍有 18.0% 的图纸使全部十个被评估系统都失败。DraftCAD-Bench 衡量一个系统把工业图纸转换为有效 CAD 的频率，以及损失在尺寸数值、构造结构和运行时执行等环节上的分布。",
+      "notes": "图示到代码：输入多视图、带尺寸标注的工程图，输出可执行的参数化 CAD 程序（build123d Python），以程序能否执行、几何是否有效和实体 IoU 判定是否解决。作者给出的现象：通过代码级检查的输出中仍有 37.6% 执行失败，说明代码层面正确不等于执行后几何正确。可与 HumanEval-V 等「图示理解 + 代码」任务对照。",
+      "url": "https://arxiv.org/abs/2612.18046"
+    },
+    {
+      "id": "dashworld",
+      "title": "DashWorld: Benchmarking Visual World Modeling on Dashboards",
+      "date": "2026-12-11",
+      "date_display": "2026-12-11（预印本挂出；2026-12-14 arXiv 公告列出）",
+      "date_kind": "preprint_posted",
+      "status": "预印本",
+      "venue": "预印本（arXiv）",
+      "authors": "Amirhossein Dabiriaghdam, Amirhossein Abaskohi, Mir Rayat Imtiaz Hossain, Adyesha Singhdeo, Lele Wang, Giuseppe Carenini",
+      "institutions": "University of British Columbia",
+      "domain": "启发",
+      "tags": [
+        "启发",
+        "世界模型",
+        "仪表盘",
+        "基准评测",
+        "GUI"
+      ],
+      "abstract_zh": "交互式仪表盘是医疗、商业等领域进行数据分析的关键工具。然而，要在这种场景中有效协作，AI 模型不仅要理解仪表盘当前显示的内容，还必须在观察到结果之前，预测一次交互（如筛选、选择或导航）带来的视觉后果。本质上，它需要一个可靠的仪表盘世界模型，从而能够在不实际执行交互的情况下规划和评估候选交互。然而，近期的视觉语言模型（VLM）和基于指令的图像编辑（IIE）模型能否充当这样的世界模型，在很大程度上仍未被探索。为研究这一能力，我们提出 DashWorld，一个包含 188 个真实世界仪表盘、覆盖六个类别和 12 种语言的基准。DashWorld 包含五个互补任务，要求模型选择、生成或描述一次交互的结果，或者推断一次已观察到的状态转移背后的动作。在开源和闭源的 VLM 与 IIE 模型上的实验表明，识别一次交互的结果远比预测它容易，并将 DashWorld 确立为推进交互式仪表盘理解和视觉世界建模的基准。",
+      "notes": "【启发·世界模型】作者结论：在仪表盘上，模型识别一次交互的结果远比预测该结果容易。合理推断：这与清单中已有的「Right Screen, Wrong Transition: World Models as Verifiers for GUI Agents」同属界面状态转移预测；对交互式图表/网页到代码（如 Beyond Static Charts、Video2Code）而言，预测交互后的界面状态可以作为检验生成代码交互逻辑的参照。待验证假设：把「预测交互结果」作为可渲染代码生成的辅助任务或验证信号，是否能提高交互式图表/网页代码的正确性。",
+      "url": "https://arxiv.org/abs/2612.17885"
+    },
+    {
+      "id": "cowise-agent-world-model",
+      "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+      "date": "2026-12-11",
+      "date_display": "2026-12-11（预印本挂出；2026-12-14 arXiv 公告列出）",
+      "date_kind": "preprint_posted",
+      "status": "预印本",
+      "venue": "预印本（arXiv）",
+      "authors": "Qing Zong, Yue Guo, Zecong Tang, Yisen Gao, Jiayu Liu, Yuxuan Liu, Zhanqiu Zhang, Yiwen Guo, Yangqiu Song",
+      "institutions": "香港科技大学, LIGHTSPEED, 香港大学, Independent Researcher",
+      "domain": "启发",
+      "tags": [
+        "启发",
+        "世界模型",
+        "智能体",
+        "代码世界模型"
+      ],
+      "abstract_zh": "世界模型帮助大语言模型智能体预判动作结果，但它们大多被训练为复现真实的下一个观察。然而，在指导智能体决策时，这种精确预测会把世界模型的能力浪费在无关细节上，而这些细节还可能掩盖智能体真正需要的信息。我们提出 CoWISE，它根据智能体的任务结果来学习世界模型预测的内容和形式。冷启动阶段教会世界模型使用多种文本形式和代码形式。在联合训练过程中，智能体根据世界模型的预测保留或修改每个动作，因此任务结果会筛选出有助于智能体成功的预测。与以往的联合训练不同——在以往方法中，世界模型仍然复现环境，只是从不断进步的智能体那里获得更多训练数据——CoWISE 让世界模型随着智能体能力的变化调整自己所表达的内容。由于两个角色共享同一个骨干模型，智能体反过来也会内化世界模型的能力：除了预判动作结果之外，它还学会在真实观察中定位重要的世界信息。仅使用 7B 和 9B 的骨干模型，CoWISE 在四个基准上超过了所有基线以及许多通过 API 调用的前沿模型。分析证实了这两种效应：智能体在单独运行以及面对有噪声的观察时都表现良好；世界模型偏好的形式因任务而异，但在不同骨干之间保持一致，这表明任务结果确实塑造了这些形式。",
+      "notes": "【启发·世界模型/智能体】作者结论：让世界模型按任务结果选择预测的内容与形式（文本或可执行程序），并与智能体共享骨干联合训练，可以提升交互式智能体表现；论文说明其基准为文本交互环境（如 ALFWorld）。合理推断：用可执行程序表示和推演环境状态，与清单中的代码世界模型（Recursive Code World Models、Code2World）思路相通；以任务成败而非还原观察来选择世界模型输出，对视觉软件修复、截图到代码中的「执行反馈」设计也有借鉴意义。待验证假设：在截图/UI 等多模态观察下，让世界模型以代码形式表达界面状态，是否同样优于逐像素或逐文本地复现观察。",
+      "url": "https://arxiv.org/abs/2612.18226"
+    },
     {
       "id": "code-as-pixels",
       "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
