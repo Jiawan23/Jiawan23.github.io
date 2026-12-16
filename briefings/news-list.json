@@ -2,8 +2,8 @@
   "title": "AI 新闻清单",
   "canvas_id": "38510c72-3bcf-4e31-8e22-4069a7024387",
   "page_url": "https://cursor.com/canvas/store-fe243b15-fc3d-474b-917b-f092815fc07d/38510c72-3bcf-4e31-8e22-4069a7024387",
-  "updated_at": "2026-12-15 07:10 (Asia/Shanghai)",
-  "coverage": "2026-12-08 至 2026-12-15",
+  "updated_at": "2026-12-16 06:54 (Asia/Shanghai)",
+  "coverage": "2026-12-08 至 2026-12-16",
   "fields": [
     "id",
     "date",
@@ -16,6 +16,94 @@
     "note"
   ],
   "items": [
+    {
+      "id": "n20261216-01",
+      "date": "2026-12-16",
+      "title": "特朗普在 G20 峰会表示拒绝全球性 AI 监管框架，但称美中将讨论 AI「护栏」",
+      "tag": "政策",
+      "importance": "高",
+      "summary": "美国总统特朗普在佛罗里达州举行的 G20 峰会上、与中国国家主席习近平同场时表示，美国「完全拒绝」任何构建全球性体制以限制或过度监管超级智能的企图，但又说可能需要施加某些监管。他称起初将由中美讨论是否共同设置一些「护栏」，双方可分别或共同推进，其他国家也可能参与。英国首相 Burnham 等与会领导人呼吁中美合作制定保障措施。",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/politics/story/2026-12-15/trump-says-u-s-will-discuss-ai-guardrails-with-china",
+      "note": "洛杉矶时报于太平洋时间 12 月 15 日 12:55 发布，折合上海时间 12 月 16 日 04:55。报道称特朗普今年前三次与习近平会面时都拒绝讨论 AI 风险，此次表态是少见的转变；双方此前已在部长级就前沿 AI 风险举行过会谈。"
+    },
+    {
+      "id": "n20261215-05",
+      "date": "2026-12-15",
+      "title": "路透：英伟达通知中国客户暂停交付多款符合美国出口管制的 AI 芯片",
+      "tag": "算力",
+      "importance": "高",
+      "summary": "路透援引知情人士报道，英伟达已通知中国客户暂停交付多款美国出口管制允许对华销售的 AI 芯片，涉及四款产品，包括 L20、RTX Pro 5000 和 RTX Pro 6000D；同时取消了新款 RTX Pro 5500 原定 12 月的小批量出货，原因之一是相关 256 卡机架系统的总算力会超出美国出口限制。知情人士未说明暂停原因和持续时间，英伟达未立即回应置评。",
+      "source": "CNBC（转载路透）",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+      "note": "消息来自匿名知情人士，英伟达未确认。CNBC 于美东 12 月 15 日 00:26 发布，折合上海时间 12 月 15 日 13:26，晚于当日上午的筛选。路透 10 月曾报道字节跳动、阿里巴巴、腾讯合计订购超过 300 万张 RTX Pro 5500，标价总额超过 350 亿美元。TechCrunch 报道：https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+    },
+    {
+      "id": "n20261215-06",
+      "date": "2026-12-15",
+      "title": "Apple 智能正式面向中国大陆用户推出，部分功能接入阿里巴巴千问",
+      "tag": "产品",
+      "importance": "高",
+      "summary": "Apple 宣布随 iOS 27.3、iPadOS 27.3 和 macOS Golden Gate 27.3 更新，向中国大陆用户推出首批 Apple 智能功能，包括实时翻译、写作工具、视觉智能、照片消除工具、智绘表情、邮件与通知摘要等。Apple 与阿里巴巴合作，用户登录千问账户后，可在 Siri、写作工具和视觉智能中使用千问，包括文本与图像理解。",
+      "source": "Apple（中国大陆）新闻稿",
+      "url": "https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/",
+      "note": "Apple 新闻稿日期为 2026 年 12 月 15 日。MacRumors 于太平洋时间 12 月 14 日 16:23 报道随 27.3 更新上线，折合上海时间 12 月 15 日 08:23，晚于当日上午的筛选。"
+    },
+    {
+      "id": "n20261215-07",
+      "date": "2026-12-15",
+      "title": "《纽约时报》与 Google 达成多年期 AI 内容授权协议",
+      "tag": "公司",
+      "importance": "高",
+      "summary": "《纽约时报》宣布与 Google 签订多年期协议，允许 Google 在其 AI 产品中基于时报文章展示实时摘要和简短节选，并用时报的文本内容训练 AI 模型；财务条款未披露。时报称，只有在合作符合其战略并体现新闻价值时才会参与此类合作。这与时报起诉 OpenAI、Perplexity 和 SpaceX 的做法形成对比。",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google/",
+      "note": "联合早报 12 月 15 日 22:57（新加坡时间，与上海时区相同）报道：https://www.zaobao.com.sg/news/world/story20261215-10160005 。此前条目 n20261208-02 记录了《纽约时报》起诉 SpaceX 的 Grok 版权案。Google 称其新闻 AI 计划已与 400 多家出版商合作。"
+    },
+    {
+      "id": "n20261215-08",
+      "date": "2026-12-15",
+      "title": "OpenAI 向美国国会和政府提议设立联邦 AI 监管机构及配套国际机构",
+      "tag": "政策",
+      "importance": "中",
+      "summary": "Axios 报道，OpenAI CEO Sam Altman 和总裁 Greg Brockman 于 12 月 15 日在华盛顿向国会和特朗普政府提议考虑设立一个专注 AI 的联邦机构，并配套一个国际机构。OpenAI 全球事务负责人 Chris Lehane 称，该联邦机构将为最强大的 AI 系统设定能力上限和安全检查点，直接或通过独立专家检查 AI 开发，并要求达不到标准的公司先解决风险再继续推进。Altman 此前一天已在 G20 峰会期间向各国领导人介绍这一设想。",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
+      "note": "属于企业提议，美国政府尚未采纳。同日 OpenAI 对齐负责人 Kai Chen 发文称 OpenAI「不追求完全的递归自我改进」。"
+    },
+    {
+      "id": "n20261215-09",
+      "date": "2026-12-15",
+      "title": "Anthropic、OpenAI、Meta 披露打击利用 AI 欺骗性招募外籍人员参加俄乌战争的行动",
+      "tag": "安全",
+      "importance": "中",
+      "summary": "Anthropic 发布报告称，Anthropic、OpenAI 和 Meta 各自发现并处置了同一场行动在自家服务上的活动：该行动以平民工作为幌子欺骗性招募外籍人员，实际让他们到俄罗斯后被编入前线作战。Anthropic 称行动方用 Claude 开发招募跟踪软件、招募话术、行程规划、薪资工具和监控应用 OneClickVisa；Meta 部分介绍了行动方如何利用 Facebook、Instagram、Threads 和 WhatsApp 接触目标，主要针对南部非洲，也涉及亚洲、东欧、拉美和中东。",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "note": "Anthropic 报告标注发布日期为 2026 年 12 月 15 日。路透同日报道：https://www.reuters.com/3fec1b0a85a0/technology/russian-firm-used-ai-lure-foreign-men-fight-ukraine-ai-companies-say-2026-12-15/"
+    },
+    {
+      "id": "n20261215-10",
+      "date": "2026-12-15",
+      "title": "韩国政府主导的「全民 AI」免费智能体服务正式上线",
+      "tag": "政策",
+      "importance": "中",
+      "summary": "韩国科学技术信息通信部牵头的「全民 AI」（AI for All）项目下，由 SK 电讯、KT 和 Kakao 牵头的三个联合体开发的三款 AI 智能体 A.ll、eeumcube 和 Dr.TalkTalk 于 12 月 15 日正式上线，使用韩国国产模型。它们不仅能问答，还能代办公共事务；前两者可通过短信和电话使用，Dr.TalkTalk 可在 KakaoTalk 中使用。政府计划明年投入 2500 亿韩元（约 1.89 亿美元），至少到 2030 年提供不限量的通用聊天和政务连接服务，部分健康咨询、教育辅助等专门服务可能收费。",
+      "source": "韩联社",
+      "url": "https://en.yna.co.kr/view/AEN20261215001300320",
+      "note": "韩联社标注 12 月 15 日 10:00（韩国时间，与上海时区相同）。"
+    },
+    {
+      "id": "n20261215-11",
+      "date": "2026-12-15",
+      "title": "美国民主党议员 Warren 等提出对大型 AI 数据中心用电征税的法案",
+      "tag": "政策",
+      "importance": "中",
+      "summary": "参议员 Elizabeth Warren、Lisa Blunt Rochester 和众议员 Brad Schneider 提出 Tax AI Data Centers Act，对大型 AI 数据中心按用电量征收消费税：峰值用电至少 20 MW 的按每千瓦时 0.10 美元，超过 500 MW 的按每千瓦时 0.20 美元，税率每年随通胀调整；高校、政府等专属运营的数据中心除外。耶鲁预算实验室估计该法案 10 年可带来超过 4400 亿美元收入。",
+      "source": "美国参议员 Warren 办公室",
+      "url": "https://www.warren.senate.gov/newsroom/press-releases/warren-blunt-rochester-schneider-introduce-bill-to-tax-ai-data-centers/",
+      "note": "仅为提出的法案，尚未通过。新闻稿日期为 2026 年 12 月 15 日。"
+    },
     {
       "id": "n20261215-01",
       "date": "2026-12-15",
