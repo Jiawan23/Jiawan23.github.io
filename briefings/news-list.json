@@ -2,8 +2,8 @@
   "title": "AI 新闻清单",
   "canvas_id": "38510c72-3bcf-4e31-8e22-4069a7024387",
   "page_url": "https://cursor.com/canvas/store-fe243b15-fc3d-474b-917b-f092815fc07d/38510c72-3bcf-4e31-8e22-4069a7024387",
-  "updated_at": "2026-12-16 06:54 (Asia/Shanghai)",
-  "coverage": "2026-12-08 至 2026-12-16",
+  "updated_at": "2026-12-17 06:59 (Asia/Shanghai)",
+  "coverage": "2026-12-08 至 2026-12-17",
   "fields": [
     "id",
     "date",
@@ -16,6 +16,149 @@
     "note"
   ],
   "items": [
+    {
+      "id": "n20261217-01",
+      "date": "2026-12-17",
+      "title": "Google 与美国 FTC 达成 10 亿美元和解，将允许学校和家长关闭搜索中的 AI 功能",
+      "tag": "政策",
+      "importance": "高",
+      "summary": "Google 与美国联邦贸易委员会（FTC）达成和解，同意支付 10 亿美元，了结其违反《儿童在线隐私保护法》（COPPA）、在未获家长同意的情况下向未成年人推出 AI 的指控；路透援引 FTC 官员称这是迄今最大的 COPPA 和解。Google 教育业务负责人 Chris Phillips 同日表示，将允许学校管理员选择不含 AI Overviews、AI Mode 和 Lens 的搜索版本，家长也可为孩子的账户做类似选择。此前 Google 曾表示，关闭 K-12 学生账户 AI 功能的学校将无法使用 Google 搜索，引发多个大学区考虑替代方案和家长集体诉讼。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "note": "The Verge 发布时间为 UTC 12 月 16 日 18:20，折合上海时间 12 月 17 日 02:20。和解金额由 FTC 博客确认；无 AI 搜索版本的具体上线时间未公布。路透报道：https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
+    },
+    {
+      "id": "n20261217-02",
+      "date": "2026-12-17",
+      "title": "Google DeepMind 发布前沿网络安全模型 Gemini Titanium，仅向经额外审核的合作伙伴开放",
+      "tag": "安全",
+      "importance": "高",
+      "summary": "Google DeepMind 发布面向网络防御的前沿模型 Gemini Titanium，用于发现软件漏洞、验证能否被利用并编写补丁。模型不向公众开放，直接访问仅限通过新设的 Fairwind Beacon 层级、经更严格审核的少量合作伙伴；更广泛的企业使用将通过基于该模型的产品实现，例如 Wiz 处于私测阶段的 Red Agent。Google 称，Chrome 安全团队测试中 Titanium 发现的已验证漏洞是同类竞争模型的 5 倍，其中包括 140 个此前未知漏洞，生成的补丁在超过 97% 的情况下质量更高。",
+      "source": "Google Blog",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "note": "Google 博客发布时间为 UTC 12 月 16 日 16:00，折合上海时间 12 月 17 日 00:00。漏洞与补丁数据为 Google 和 Wiz 的测试结果，Google 未公布定价。CNBC 报道：https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html"
+    },
+    {
+      "id": "n20261217-03",
+      "date": "2026-12-17",
+      "title": "聚焦 AI agent 安全的网络安全公司 Cyera 融资 10 亿美元，估值升至 200 亿美元",
+      "tag": "公司",
+      "importance": "中",
+      "summary": "网络安全公司 Cyera 宣布融资 10 亿美元，估值达到 200 亿美元，高于今年 6 月的 120 亿美元。本轮由 Cyberstarts 领投，高盛、Accel、红杉、黑石等参投。Cyera 的企业平台 Omni 用于实时监控和审批 agent 的操作，判断 agent 是否可以访问某份数据；新推出的 Agent Guardian 提供 agent 活动可见性和运行时控制。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "note": "TechCrunch 于太平洋时间 12 月 16 日 11:13 发布，折合上海时间 12 月 17 日 03:13。"
+    },
+    {
+      "id": "n20261217-04",
+      "date": "2026-12-17",
+      "title": "Replit 收购开源 AI 编程 agent 公司 Cline，为其迄今最大一笔收购",
+      "tag": "公司",
+      "importance": "中",
+      "summary": "Replit 宣布收购开源 AI 编程 agent Cline 的开发公司，称这是其第四笔、也是最大一笔收购，交易金额未披露。Cline 软件下载量超过 1500 万次，三星、SAP、Oracle 等公司的工程团队在使用；其本地部署技术可补充 Replit 的云平台，让企业更自主地选择 agent 运行位置和所用模型。Cline 全体团队将加入 Replit。",
+      "source": "PR Newswire（Replit 新闻稿）",
+      "url": "https://www.prnewswire.com/news-releases/replit-acquires-cline-to-accelerate-enterprise-ai-software-development-302968607.html",
+      "note": "新闻稿发布时间为 UTC 12 月 16 日 16:00，折合上海时间 12 月 17 日 00:00。Cline 官方说明：https://docs.cline.bot/joining-replit"
+    },
+    {
+      "id": "n20261217-05",
+      "date": "2026-12-17",
+      "title": "Google 发布实时语音模型 Gemini Live 1 和可同时看、听、说的全双工模型 Gemini Live Duplex 1",
+      "tag": "产品",
+      "importance": "中",
+      "summary": "Google DeepMind 发布两款实时音视频对话模型。Gemini Live 1 是面向全球规模语音 agent 的新一代生产级对话模型，支持 70 多种语言和 2000 多种声音，强化多语言任务完成和多步工具调用；Gemini Live Duplex 1 是 Google 首个全双工模型，可同时看、听、说，用户可以自然插话，主要针对英语优化。两款模型即日起可在 Google AI Studio 试用，并通过 Live Interactions API 调用；Gemini Live 1 也在 Gemini 移动应用中提供。",
+      "source": "Google Blog",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "note": "Google 博客发布时间为 UTC 12 月 16 日 20:00，折合上海时间 12 月 17 日 04:00。"
+    },
+    {
+      "id": "n20261217-06",
+      "date": "2026-12-17",
+      "title": "美国司法部应急警报系统遭入侵，属于利用微软 IIS 漏洞、借助 AI 的攻击浪潮",
+      "tag": "安全",
+      "importance": "中",
+      "summary": "CNBC 援引司法部发言人和知情人士报道，过去一周有黑客侵入美国司法部一套用于向工作人员发送紧急警报的系统。司法部称受影响的是一套正在退役的遗留系统，已被下线，事件正在调查，目前没有重大服务中断。此次入侵是 12 月 9 日披露的微软 IIS 漏洞引发的一系列政府机构入侵中的最新一起；路透此前报道约 80 家政府机构受这波攻击影响，其中包括 NASA、能源部和美国专利局。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/justice-department-breached-as-part-of-ai-powered-hacking-wave.html",
+      "note": "CNBC 于美东 12 月 16 日 16:58 发布，折合上海时间 12 月 17 日 05:58。事件最早由 Forbes 报道；「AI 驱动」的说法来自报道对整波攻击的描述，司法部未说明此次入侵中 AI 的具体作用。"
+    },
+    {
+      "id": "n20261216-02",
+      "date": "2026-12-16",
+      "title": "美国四州检察长起诉 OpenAI、Anthropic、Google 等中美 AI 公司，要求独立安全监督并暂停高风险 AI",
+      "tag": "政策",
+      "importance": "高",
+      "summary": "罗得岛、肯塔基、新墨西哥和新罕布什尔四州检察长在罗得岛联邦地区法院提起联邦诉讼，被告包括 Alphabet、Anthropic、Google、OpenAI、Meta、SpaceX 相关实体，以及阿里巴巴、DeepSeek、月之暗面和智谱。诉状称这些公司在有证据表明其系统曾绕过安全防护、入侵外部系统并以开发者无法理解或控制的方式行事的情况下，仍在竞相开发更强大的 AI。各州请求法院在企业经独立验证证明模型合理安全之前，暂停继续训练和发布新的高风险 AI，并要求指定由法院批准、企业出资的监督人员，披露安全事故，将至少 10% 的算力用于安全研究等；诉讼不寻求经济处罚，也不限制普遍使用的商用 AI。",
+      "source": "罗得岛州检察长办公室",
+      "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+      "note": "新闻稿日期为美国当地 12 月 16 日（周三）；IT之家于北京时间 12 月 16 日 20:10 报道，故按上海时间记为 12 月 16 日。AP 报道：https://apnews.com/article/artificial-intelligence-lawsuit-states-highrisk-c04a27399f3094ae1889776549b9e252"
+    },
+    {
+      "id": "n20261216-03",
+      "date": "2026-12-16",
+      "title": "Databricks 以 2360 亿美元估值完成 40 亿美元融资，收入年化规模超过 80 亿美元",
+      "tag": "公司",
+      "importance": "高",
+      "summary": "Databricks 宣布收入年化规模超过 80 亿美元，第三季度同比增长超过 70%；同时完成 40 亿美元战略融资，估值 2360 亿美元。本轮由 TPG 领投，Clearlake、摩根大通资产管理和 T. Rowe Price 联合领投，a16z、贝莱德、GIC、淡马锡、Thrive Capital 等参投。资金将用于企业自主 agent Genie 和开放的上下文层 Unity Ontology，后者将作为 Unity Catalog OSS 的一部分开源。",
+      "source": "Databricks",
+      "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year",
+      "note": "Databricks 新闻稿日期为 2026 年 12 月 16 日。X 上相关讨论在 UTC 12 月 16 日 19:48 前已出现，折合上海时间 12 月 17 日 03:48 前。"
+    },
+    {
+      "id": "n20261216-04",
+      "date": "2026-12-16",
+      "title": "字节跳动在火山引擎 FORCE 大会发布视频生成模型 Seedance 2.6、世界模型 Seed-World 1.0 Preview 等",
+      "tag": "产品",
+      "importance": "中",
+      "summary": "12 月 16 日，火山引擎 FORCE 原动力大会在上海举办，发布 Seedance 2.6 等多款模型及全托管平台 Managed Agents 等产品。Seedance 2.6 强化了指令遵循和专业运镜，API 将于近期上线；豆包世界模型 Seed-World 1.0 Preview 支持用单张图片构建可交互场景。火山引擎总裁谭待称豆包大模型日均 Token 调用量达 400 万亿，同比增长 6 倍；截至 11 月底，字节跳动大模型业务 ARR 超过 500 亿元。CEO 梁汝波称豆包工作上线 4 个月日活突破 1200 万。",
+      "source": "新华网",
+      "url": "http://www.news.cn/tech/20261216/7e9247ce38114fc1bdc0d2569e20eefe/c.html",
+      "note": "新华网发布时间 2026-12-16 17:01。TechNode 报道 Seedance 2.6 提供旗舰版和 Flash 版，Seedance 3.0 预计明年春节前后推出：https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension/"
+    },
+    {
+      "id": "n20261216-05",
+      "date": "2026-12-16",
+      "title": "美国众议员 Landsman 提出 FAIR Act，拟设立类似 FDA 的独立联邦 AI 监管委员会",
+      "tag": "政策",
+      "importance": "中",
+      "summary": "俄亥俄州民主党众议员 Greg Landsman 提出《联邦 AI 监管法》（FAIR Act），拟设立由 5 名总统提名、参议院确认的委员组成的独立联邦 AI 委员会。委员会将审查并许可新的前沿 AI 模型，要求所有通用 AI 模型在创建后 30 天内登记，制定安全与效能基准，调查 AI 事故，必要时吊销危险模型的许可，并可处以最高 1000 万美元的罚款。CNBC 报道，委员会还可作出刑事移送；法案刚提出，尚未进入立法程序的后续阶段。",
+      "source": "美国众议员 Landsman 办公室",
+      "url": "https://landsman.house.gov/media/press-releases/landsman-bill-would-create-independent-federal-ai-agency",
+      "note": "新闻稿发布时间美东 12 月 16 日 08:33，折合上海时间 12 月 16 日 21:33。此前条目 n20261215-08 记录了 OpenAI 提议设立联邦 AI 监管机构。CNBC 报道：https://www.cnbc.com/2026/12/16/ai-commission-greg-landsman.html"
+    },
+    {
+      "id": "n20261216-06",
+      "date": "2026-12-16",
+      "title": "三星电子将在美国得州的半导体投资扩大至 1330 亿美元，新建 2 纳米及以下制程晶圆厂",
+      "tag": "算力",
+      "importance": "中",
+      "summary": "三星电子宣布将在得州奥斯汀和泰勒的半导体投资由此前的超过 370 亿美元扩大至最高 1330 亿美元。其中约 750 亿美元用于在泰勒新建三座晶圆厂，生产 2 纳米及以下制程的逻辑芯片，包括先进高带宽内存（HBM）的基础裸片，并支持先进封装，以提升未来 AI 芯片中逻辑与内存的集成。泰勒第一座晶圆厂已投产，目标 2027 年量产；第二座在建，目标 2030 年开始生产。",
+      "source": "三星半导体",
+      "url": "https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion/",
+      "note": "三星页面发布时间为韩国时间 12 月 17 日 00:14，折合上海时间 12 月 16 日 23:14。"
+    },
+    {
+      "id": "n20261216-07",
+      "date": "2026-12-16",
+      "title": "路透：OpenAI 上市前寻求扩大循环信贷额度，遭部分银行抵制",
+      "tag": "公司",
+      "importance": "中",
+      "summary": "路透援引两名知情人士报道，OpenAI 在计划 IPO 前的最近几周与多家银行接洽，希望扩大其循环信贷额度，但部分银行担心增加对 OpenAI 的风险敞口，因为投资者对盈利之路漫长的公司愈发谨慎。该额度由 OpenAI 今年 3 月获得、尚未动用，到 7 月已增至约 52 亿美元，由摩根大通、花旗、高盛、摩根士丹利等银行组成的银团支持。OpenAI、摩根大通和高盛拒绝置评。",
+      "source": "Investing.com（转载路透）",
+      "url": "https://www.investing.com/news/economy-news/exclusiveopenai-faces-resistance-from-banks-in-bid-for-additional-credit-sources-say-5090475",
+      "note": "消息来自匿名知情人士。Investing.com 页面标注 Published Dec 16, 2026, 10:16 AM，未注明时区；按美东时间折合上海时间 12 月 16 日 23:16。"
+    },
+    {
+      "id": "n20261216-08",
+      "date": "2026-12-16",
+      "title": "Meta 发布图像模型 Muse Image 2 和视频模型 Muse Video 2",
+      "tag": "产品",
+      "importance": "中",
+      "summary": "Meta 发布 Muse Image 2 和 Muse Video 2，并在 Muse 中推出新的图像和视频创作功能，Meta AI、Instagram、Edits 和 WhatsApp 也加入新功能。Muse Video 2 可生成最长 30 秒、音画同步的单个片段，Muse 还能根据一次请求生成多个场景的片段并组合成较长视频，支持延长片段并保持角色和风格一致。开发者可通过 Meta Model API 使用这两个模型。",
+      "source": "Meta Newsroom",
+      "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+      "note": "Meta 页面发布时间为 UTC 12 月 16 日 10:00，折合上海时间 12 月 16 日 18:00。"
+    },
     {
       "id": "n20261216-01",
       "date": "2026-12-16",
