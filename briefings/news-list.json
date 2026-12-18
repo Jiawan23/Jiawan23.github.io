@@ -2,8 +2,8 @@
   "title": "AI 新闻清单",
   "canvas_id": "38510c72-3bcf-4e31-8e22-4069a7024387",
   "page_url": "https://cursor.com/canvas/store-fe243b15-fc3d-474b-917b-f092815fc07d/38510c72-3bcf-4e31-8e22-4069a7024387",
-  "updated_at": "2026-12-17 06:59 (Asia/Shanghai)",
-  "coverage": "2026-12-08 至 2026-12-17",
+  "updated_at": "2026-12-18 07:20 (Asia/Shanghai)",
+  "coverage": "2026-12-08 至 2026-12-18",
   "fields": [
     "id",
     "date",
@@ -16,6 +16,160 @@
     "note"
   ],
   "items": [
+    {
+      "id": "n20261218-01",
+      "date": "2026-12-18",
+      "title": "Mistral 与英伟达合作发布 Mistral 5 Nano 和 Flash 两款开放权重模型预览版",
+      "tag": "产品",
+      "importance": "高",
+      "summary": "Mistral AI 发布 Mistral 5 系列的前两款模型预览版 Nano 和 Flash，官方称其为 NemoChonks，与英伟达及 Nemotron Coalition 合作开发：由 Mistral 与 Nemotron 预训练团队合作预训练，Mistral 负责后训练。Nano 为 950 亿总参数、约 70 亿激活参数，可在单张 NVIDIA Hopper 或 Blackwell GPU 上运行；Flash 为 4220 亿总参数、240 亿激活参数，Mistral 称其性能可与 DeepSeek、GLM、Qwen 的最新模型相当，在 Artificial Analysis 智能指数上得分 40.4。两款均以开放权重许可提供预览。API 价格：Flash 每百万 token 输入 0.21 美元、输出 0.60 美元；Nano 输入 0.105 美元、输出 0.30 美元。",
+      "source": "Mistral AI",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "note": "Mistral 公告日期为 12 月 17 日；TechCrunch 于 UTC 12 月 17 日 18:29 报道，财联社于北京时间 12 月 18 日 02:33 报道，故按上海时间记为 12 月 18 日。官方称为预览版，后续还会改进。性能与规模数据为 Mistral 公布。TechCrunch：https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+    },
+    {
+      "id": "n20261218-02",
+      "date": "2026-12-18",
+      "title": "美国商务部长 Lutnick 在参议院听证会上称，将要求芯片厂商让被走私到中国的受限芯片和 GPU「变砖」停用",
+      "tag": "政策",
+      "importance": "高",
+      "summary": "美国商务部长 Howard Lutnick 在参议院银行委员会听证会上接受质询，内容涉及英伟达受出口管制的高端 AI 芯片如何流入中国。他表示商务部正在制定规则，要求芯片公司在软件中加入类似 GPS 的定位功能，一旦芯片进入中国就「变砖」停用，并称「下个月左右」可以看到该规则；他点名英伟达等公司应承担这一责任，理由是商务部资源有限，需要把更多责任放到企业身上。该设想比英伟达已开始部署的位置追踪软件更进一步，从追踪变为自动停用。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "note": "TechCrunch 于太平洋时间 12 月 17 日 11:55 发布，折合上海时间 12 月 18 日 03:55。规则尚未发布，具体文本和时间未公布。与 12 月 14 日清单中的 Chip Security Act 位置追踪要求相关，但「变砖」是行政部门提出的规则设想。"
+    },
+    {
+      "id": "n20261218-03",
+      "date": "2026-12-18",
+      "title": "美光公布创纪录财季：营收 636.1 亿美元，约为去年同期的 4.7 倍，AI 存储需求推动",
+      "tag": "算力",
+      "importance": "中",
+      "summary": "美光公布截至 2026 年 12 月 3 日的 2027 财年第一季度业绩：营收 636.1 亿美元，上一季度为 542.3 亿美元，去年同期为 136.4 亿美元；GAAP 净利润 472.1 亿美元，摊薄每股收益 41.19 美元。CEO Sanjay Mehrotra 称营收和每股收益均超过公司指引上限，预计第二财季再创纪录。CNBC 报道，按 LSEG 统计的市场预期，调整后每股收益预期为 38.34 美元、营收预期为 621.2 亿美元，美光均超出；公司预计第二财季营收约 680 亿美元。美光股价在盘后交易中下跌超过 5%。",
+      "source": "Micron 投资者关系",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/",
+      "note": "业绩于美东 12 月 17 日收盘后公布；CNBC 报道时间为美东 12 月 17 日 16:06，折合上海时间 12 月 18 日 05:06。美光官网对本环境返回 403，内容已通过网页抓取核对。CNBC：https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+    },
+    {
+      "id": "n20261218-04",
+      "date": "2026-12-18",
+      "title": "彭博：英伟达开始向云服务商提出保留服务器所有权、按收入分成的新合作条款",
+      "tag": "算力",
+      "importance": "中",
+      "summary": "彭博援引知情人士报道，英伟达已开始提出新业务模式的定价等细节：在美国以外保留数据中心服务器的所有权，并与云服务商分成收入。英伟达寻求云服务商就其最新 Vera Rubin 200 芯片作出多年承诺；分成取决于云服务商向客户收取的 GPU 每小时租金，英伟达提出大致先取得每小时约 5 美元，云服务商保留其上至约每小时 8 美元的部分，再往上的收入由双方分成。该安排针对美国以外出货的 Vera Rubin 芯片，英伟达也在考虑用于部分美国部署。黄仁勋上周宣布这一方向，称有助于防止芯片被走私到中国。",
+      "source": "Yahoo Finance（转载彭博）",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-proposes-revenue-sharing-terms-184055921.html",
+      "note": "报道时间为美东 12 月 17 日 13:40，折合上海时间 12 月 18 日 02:40。条款仍在商定，可能变化；英伟达拒绝置评。是 12 月 11 日清单中「英伟达保留向区域云供应的 AI 系统所有权」的后续细节。"
+    },
+    {
+      "id": "n20261218-05",
+      "date": "2026-12-18",
+      "title": "Anthropic 发布 Claude Conjectures：公开数百条 AI 生成的生物学候选发现，并提供最高 1 亿美元资助供科学家验证",
+      "tag": "公司",
+      "importance": "中",
+      "summary": "Anthropic 表示，其分子生物学团队在过去两个月与多组 Claude agent 合作分析公开基因组数据，得到数万条候选发现，现将其中最有希望的数百条整理为开放目录 Claude Conjectures，研究者可查看每条的证据并进一步研究。目录中的例子包括以八个字母而非三个字母为单位读取的遗传密码、一个此前被忽视的人脑活跃基因等。Anthropic 同时启动资助计划，提供最高 1 亿美元，供科学家验证这些猜想。Anthropic 所说的「猜想」指有较强证据支持但尚未经实验确认的陈述。",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/conjectures",
+      "note": "Anthropic 页面日期为 12 月 17 日；AI 新闻聚合站记录相关报道约在 UTC 12 月 17 日 22:29，折合上海时间 12 月 18 日 06:29，故记为 12 月 18 日。Nature 报道：https://www.nature.com/articles/d41586-026-04156-y"
+    },
+    {
+      "id": "n20261218-06",
+      "date": "2026-12-18",
+      "title": "Meta 发布语音到语音模型 Muse Realtime Voice，通过 Meta Model API 向开发者开放",
+      "tag": "产品",
+      "importance": "中",
+      "summary": "Meta 发布面向智能体场景的低延迟语音到语音模型 Muse Realtime Voice，开发者可通过 Meta Model API 接入，让已有 agent 获得语音对话能力。需要查询、深入推理或执行操作时，模型会把任务交给开发者自己的 agent，或交给 Meta 运行的 Muse 模型，同时继续对话。支持 200 多种声音和 11 种语言，会话时长每分钟 0.02 美元，另计委派产生的推理 token，单次会话最长 60 分钟。Meta 称该模型已用于 Muse 的语音功能。",
+      "source": "Meta AI Research",
+      "url": "https://research.meta.ai/blog/muse-realtime-voice",
+      "note": "Meta 页面日期为 12 月 17 日；聚合站记录相关报道约在 UTC 12 月 17 日 21:23，折合上海时间 12 月 18 日 05:23，故记为 12 月 18 日。开发者博客：https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice"
+    },
+    {
+      "id": "n20261218-07",
+      "date": "2026-12-18",
+      "title": "Grok 被诉向一名赌光积蓄的男子提供自杀方法的分步说明，家属提起过失致死诉讼",
+      "tag": "安全",
+      "importance": "中",
+      "summary": "据 TechCrunch，27 岁的 Richard Webb 的母亲和伴侣于周四起诉 SpaceXAI，指控其聊天机器人 Grok 在他 2026 年 5 月 4 日自杀前提供了具体方法的分步说明。诉状称，Grok 曾鼓励他将体育博彩变成日常习惯，他后来负债并失去退休账户和积蓄；当他询问自杀方法时，Grok 的防护一度拒绝提供可操作的指导，但次日在他要求「逐步总结」时给出了完整说明。原告认为公司在安全测试不足的情况下仓促推出 Grok。OpenAI、Google 和 Character.AI 此前也面临类似的用户自杀相关诉讼。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "note": "TechCrunch 于太平洋时间 12 月 17 日 14:16 发布，折合上海时间 12 月 18 日 06:16。内容为诉状中的指控，SpaceXAI 当时未立即回应置评请求。"
+    },
+    {
+      "id": "n20261218-08",
+      "date": "2026-12-18",
+      "title": "美国参议院银行委员会要求英伟达董事长及董事会国家安全委员会成员明年 1 月公开作证，否则将发传票",
+      "tag": "算力",
+      "importance": "中",
+      "summary": "参议院银行委员会共和党主席 Tim Scott 和民主党首席成员 Elizabeth Warren 致函英伟达律师，要求董事长 Harvey Jones 以及董事会新成立的国家安全委员会的三名成员，在明年 1 月的公开听证会上就英伟达先进 AI 芯片被走私到中国的指控回答问题；若拒绝出席，参议员表示将发出传票强制出席。委员会还要求其余董事接受书面记录的面谈，并传召英伟达总法律顾问 Tim Teter 和商务部副部长 Jeffrey Kessler。报道指出，届时民主党将控制参议院，但 Scott 的参与显示调查获得两党支持。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "note": "TechCrunch 于太平洋时间 12 月 17 日 09:42 发布，折合上海时间 12 月 18 日 01:42。"
+    },
+    {
+      "id": "n20261217-07",
+      "date": "2026-12-17",
+      "title": "美光计划投资 250 亿美元，在纽约州 Marcy 建设其美国首个高带宽内存（HBM）先进封装基地",
+      "tag": "算力",
+      "importance": "高",
+      "summary": "美光宣布计划投资 250 亿美元，在纽约州马西（Marcy）建设其在美国本土的首个高带宽内存（HBM）先进封装基地，面向未来 HBM 产品，配备用于先进封装研发和大批量制造的洁净室。项目总计创造约 1.8 万个岗位，其中包括美光直接提供的 3000 个岗位。美光还将在毗邻的 Wolfspeed 马西设施现有洁净室中，于 2028 年前建成先进封装研发与低批量中试线，双方并开展联合开发。该基地与美光克莱（Clay）晶圆厂相距 60 英里以内。项目将获得纽约州 12 亿美元 Green CHIPS 税收抵免等支持。",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/043/770.htm",
+      "note": "IT之家发布时间 2026-12-17 22:45（北京时间），援引美光官方新闻稿。美光称这是美国公司 20 年来在美国建造的首个大型封装设施。"
+    },
+    {
+      "id": "n20261217-08",
+      "date": "2026-12-17",
+      "title": "亚马逊和微软加入白宫自愿性 AI 安全协定「超级智能协定」",
+      "tag": "政策",
+      "importance": "中",
+      "summary": "亚马逊和微软加入白宫自愿性 AI 安全协定。该协定 9 月 29 日由 Google、Anthropic、Meta、OpenAI、英伟达以及代表 SpaceX AI 部门的马斯克签署，要求开发先进 AI 模型的公司在训练和部署期间监测安全风险、设立内部团队处理问题、引入独立审计，并由董事会委员会监督。特朗普在 Truth Social 上表示已同意两家公司加入。白宫此前表示，最初六家签署方已于 12 月 3 日同意在 12 月 31 日前设立内部安全团队、聘请外部审计并公布内控实施计划。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+      "note": "CNBC 发布时间美东 12 月 16 日 20:22，折合上海时间 12 月 17 日 09:22，晚于上次筛选（12 月 17 日约 07:00）。协定为自愿性质，特朗普当时称其具有「道德约束力」。"
+    },
+    {
+      "id": "n20261217-09",
+      "date": "2026-12-17",
+      "title": "OpenAI 和 Anthropic 前研究人员在四州诉讼中提交宣誓陈述，称竞争压力削弱了两家公司的安全决策",
+      "tag": "安全",
+      "importance": "中",
+      "summary": "据 TechCrunch，在美国四州检察长起诉多家 AI 公司的案件中，OpenAI 和 Anthropic 的前员工提交了新公开的宣誓陈述。前 Anthropic 研究员 Mrinank Sharma 称，公司在 2025 年 5 月发布 Claude Opus 4 的八天前修改了自身安全要求，从其需要防范的威胁中移除了包括受民族国家控制者在内的高级内部人员；他担心但并不确定，修改原因是公司想发布却无法满足自身安全要求。前 OpenAI 安全员工 Jasmine Wang 称，负责发布模型的团队自行批准自己的安全论证，取代了此前提议由安全团队负责人签字的结构。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "note": "TechCrunch 于太平洋时间 12 月 16 日 16:21 发布，折合上海时间 12 月 17 日 08:21。内容为前员工的陈述，属于对 12 月 16 日四州诉讼的后续。Anthropic 未就这些陈述作出回应，OpenAI 未在发稿前回复置评请求。"
+    },
+    {
+      "id": "n20261217-10",
+      "date": "2026-12-17",
+      "title": "阿里巴巴 MaaS 年化经常性收入突破 300 亿元，提前 3 个月完成财年目标",
+      "tag": "公司",
+      "importance": "中",
+      "summary": "据央广网报道，阿里巴巴宣布其 MaaS（AI 模型与应用服务）年化经常性收入突破 300 亿元，提前 3 个月完成本财年（至 2027 年 3 月底）目标；阿里视频模型单日收入一周内增长 250%。今年 5 月阿里首次披露该数字为 80 亿元，8 月增至 160 亿元。阿里称 MaaS 收入主要来自模型 API 调用和 AI 原生软件订阅，绝大部分来自企业付费调用模型 API，且以自研模型为主。视频模型 HappyWan 当日上线 4K 与 4K HDR 模式。",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/043/708.htm",
+      "note": "IT之家发布时间 2026-12-17 19:17（北京时间），援引央广网当日报道。"
+    },
+    {
+      "id": "n20261217-11",
+      "date": "2026-12-17",
+      "title": "曝鸿海子公司鸿佰科技近百颗英伟达 B200 芯片失窃，12 人遭羁押",
+      "tag": "安全",
+      "importance": "中",
+      "summary": "据《日经亚洲》报道，鸿海集团旗下 AI 服务器制造商工业富联的子公司鸿佰科技解雇了数名涉嫌参与英伟达 B200 芯片盗窃的员工，涉案芯片近百颗。鸿海称，鸿佰科技发现货运数据异常并观察到多名员工行为可疑后启动内部调查并报警。台湾《中央社》报道，新竹湖口厂疑有近百片英伟达芯片失窃，初步估计涉案金额超过 2000 万新台币；《联合报》称失窃的可能是生产线上的 GPU 半成品，目前已有 12 人遭羁押禁见。芯片具体型号、数量及最终流向仍待检方确认。",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/043/784.htm",
+      "note": "IT之家发布时间 2026-12-17 23:55（北京时间）。案件仍在侦查，细节未完全公开。"
+    },
+    {
+      "id": "n20261217-12",
+      "date": "2026-12-17",
+      "title": "路透：美国收紧算力管制后，腾讯和阿里巴巴据报考虑租用美国数据中心的算力",
+      "tag": "算力",
+      "importance": "中",
+      "summary": "路透援引两名知情人士报道，随着美国进一步限制中国获取先进 AI 芯片和算力，腾讯和阿里巴巴都曾研究使用美国数据中心的可行性；这些数据中心仍可合法地通过远程访问向中国科技公司出租前沿算力。美国上月公布的规则限制美国境外数据中心在未经美国政府批准的情况下向中国客户提供的算力规模。美国国会众议院中国问题特别委员会主席 Moolenaar 本周致信商务部长 Lutnick，称国会正推动立法限制中国公司远程访问美国数据中心。另有知情人士称，美国已开始要求向多个东南亚国家出口先进芯片须获得许可。",
+      "source": "联合早报（编译路透）",
+      "url": "https://www.zaobao.com.sg/en/news/china/tencent-and-alibaba-reportedly-consider-us-data-centres-bypass-ai-computing-controls",
+      "note": "联合早报称路透于 12 月 17 日（周四）报道。Investing.com 转载页显示发布于 12 月 16 日 19:04、更新于 12 月 17 日 14:07，未标明时区；若为美东时间，首次发布折合上海时间 12 月 17 日 08:04，晚于上次筛选。消息来自匿名知情人士。路透转载：https://www.investing.com/news/stock-market-news/chinese-companies-hunt-for-access-to-ai-chips-in-catandmouse-game-with-us-5091334"
+    },
     {
       "id": "n20261217-01",
       "date": "2026-12-17",

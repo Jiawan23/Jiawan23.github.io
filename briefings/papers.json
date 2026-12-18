@@ -1,8 +1,140 @@
 {
-  "updated_at": "2026-12-17T07:30:00+08:00",
+  "updated_at": "2026-12-18T07:30:00+08:00",
   "timezone": "Asia/Shanghai",
-  "source_note": "Verified from arXiv abs pages, ACL Anthology, PMLR, RSS 2025 site, conference comments, and COLM 2025 accepted-papers page (2026-12-12). Institutions marked 未核实 when not clearly listed. Prior entries retained; added papers listed in the Friday 11 December 2026 arXiv announcement. Saturday 2026-12-12 status tracking verified publication/acceptance for Video2Code (EMNLP 2026), UIBenchKit (ASE 2026), Code2World (NeurIPS 2026), CoAct-1 (ICLR 2026), Magma (CVPR 2025), pi0.5 (CoRL 2025 / PMLR 305), M2-Coder (ICML 2026), and Beyond NL2Code (TMLR August 2026). 2026-12-15: added 6 papers listed in the Monday 14 December 2026 arXiv announcement (posted 2026-12-11): SCHetch, LedgerSVG, GenByCode, DraftCAD-Bench (核心); DashWorld, CoWISE (启发). Verified from arXiv abs pages and PDF first pages. 2026-12-16: added 8 papers listed in the Tuesday 15 December 2026 arXiv announcement: Code-as-VAE, 4DCodeArena, Procedural VFX Generation with AI Agents, SeeFixBench, Dust, ArtiLogic, CAESR-Bench (核心); JiT-World (启发). Also backfilled 2 earlier papers whose COLM 2026 proceedings records were registered in Crossref on 2026-12-15 and were not previously listed: FronTalk (arXiv 2025-12-05) and OpusAnimation (arXiv 2025-10-02). Verified from arXiv abs pages, HTML/PDF first pages, and Crossref. 2026-12-17: added 7 papers listed in the Wednesday 16 December 2026 arXiv announcement (posted 2026-12-14 to 2026-12-15): DraftForge, SELFPro, Unlimited SVG, MATE-CAD, Design2Real, NumCAD (核心); CSVR (启发). Also backfilled Raven (arXiv 2612.23051), posted 2026-10-19 but first listed as a cs.HC new submission in the 2026-12-16 announcement. Verified from arXiv abs pages, PDF first pages, and arXiv API.",
+  "source_note": "Verified from arXiv abs pages, ACL Anthology, PMLR, RSS 2025 site, conference comments, and COLM 2025 accepted-papers page (2026-12-12). Institutions marked 未核实 when not clearly listed. Prior entries retained; added papers listed in the Friday 11 December 2026 arXiv announcement. Saturday 2026-12-12 status tracking verified publication/acceptance for Video2Code (EMNLP 2026), UIBenchKit (ASE 2026), Code2World (NeurIPS 2026), CoAct-1 (ICLR 2026), Magma (CVPR 2025), pi0.5 (CoRL 2025 / PMLR 305), M2-Coder (ICML 2026), and Beyond NL2Code (TMLR August 2026). 2026-12-15: added 6 papers listed in the Monday 14 December 2026 arXiv announcement (posted 2026-12-11): SCHetch, LedgerSVG, GenByCode, DraftCAD-Bench (核心); DashWorld, CoWISE (启发). Verified from arXiv abs pages and PDF first pages. 2026-12-16: added 8 papers listed in the Tuesday 15 December 2026 arXiv announcement: Code-as-VAE, 4DCodeArena, Procedural VFX Generation with AI Agents, SeeFixBench, Dust, ArtiLogic, CAESR-Bench (核心); JiT-World (启发). Also backfilled 2 earlier papers whose COLM 2026 proceedings records were registered in Crossref on 2026-12-15 and were not previously listed: FronTalk (arXiv 2025-12-05) and OpusAnimation (arXiv 2025-10-02). Verified from arXiv abs pages, HTML/PDF first pages, and Crossref. 2026-12-17: added 7 papers listed in the Wednesday 16 December 2026 arXiv announcement (posted 2026-12-14 to 2026-12-15): DraftForge, SELFPro, Unlimited SVG, MATE-CAD, Design2Real, NumCAD (核心); CSVR (启发). Also backfilled Raven (arXiv 2612.23051), posted 2026-10-19 but first listed as a cs.HC new submission in the 2026-12-16 announcement. Verified from arXiv abs pages, PDF first pages, and arXiv API. 2026-12-18: added 6 papers listed in the Thursday 17 December 2026 arXiv announcement (posted 2026-12-15 to 2026-12-16): Image to Code to Image, BlueprintAgent v2, 3DSceneBench, WorldMax, Agentic Programming of Articulated Motion for Video Authoring and Editing (核心); AuraWorld (启发). Verified from arXiv abs pages and PDF first pages. BlueprintAgent v2 acceptance is from the arXiv comment.",
   "papers": [
+    {
+      "id": "image-to-code-to-image",
+      "title": "Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness",
+      "date": "2026-12-16",
+      "date_display": "2026-12-16（预印本挂出；2026-12-17 arXiv 公告列出）",
+      "date_kind": "preprint_posted",
+      "status": "预印本",
+      "venue": "预印本（arXiv）",
+      "authors": "Jiacheng Cui, Xinyue Bi, Jiacheng Liu, Xiaohan Zhao, Zhiqiang Shen",
+      "institutions": "Mohamed bin Zayed University of Artificial Intelligence",
+      "domain": "核心",
+      "tags": [
+        "核心",
+        "代码到视觉",
+        "图像生成",
+        "编码智能体",
+        "harness"
+      ],
+      "abstract_zh": "现代图像生成依赖 GAN、扩散模型或自回归模型的隐式视觉表征。这些方法直接合成像素，没有显式的物体、光照或相机，因此其输出除了重新生成之外难以验证或修正。我们探索另一种范式：把代码作为可执行视觉表征（CEVR），并通过 Image-to-Code-to-Image 框架实现。在该框架中，编码智能体通过结构化场景构建、物理渲染和迭代精炼来生成图像。尽管具有可解释性、可编辑性和可验证性，基于代码的图像生成仍存在明显的照片真实感差距。我们认为，这种真实感差距在很大程度上是 harness 的差距。为弥合这一差距，我们提出一种摄影式智能体 harness，整合三个必要组成部分：物理世界、摄影相机和批判性审视。该 harness 支持有物理依据的场景构建、摄影式渲染和由反馈驱动的代码精炼，且不依赖生成模型或外部资产。在四个前沿编码智能体以及来自十个 ImageNet-1K 场景类别的 12,790 张真实照片上，相对于 Canvas2D harness，CEVR 将 KD-DINOv2 降低 41%–61%，将 CMMD 降低 4%–17%。尽管真实感差距仍然存在，这些发现凸显了 CEVR 的潜力，并把智能体 harness 设计确立为照片级真实感图像生成的一个有前景的方向。代码已公开。",
+      "notes": "代码到视觉：编码智能体以可执行程序表示图像，经结构化场景构建、物理渲染和迭代改代码来生成图像。作者结论：照片真实感差距在很大程度上来自 harness，加入物理世界、摄影相机和批判性审视后，相对 Canvas2D harness 能降低分布距离，但差距仍在。与清单中的 GenByCode、Code as Pixels 同属用代码生成图像的路线，可对照「harness 设计」是否比单纯加强模型更能缩小写实差距。",
+      "url": "https://arxiv.org/abs/2612.27210"
+    },
+    {
+      "id": "blueprintagent-v2",
+      "title": "BlueprintAgent v2: Relation-Level Agent Control for Constructing Structural Digital Assets from Technical Drawings",
+      "date": "2026-12-16",
+      "date_display": "2026-12-16（预印本挂出；2026-12-17 arXiv 公告列出）。arXiv 评论标注 Accepted at AAAI-27 (Main Technical Track)",
+      "date_kind": "preprint_posted",
+      "status": "已录用：AAAI 2027 Main Technical Track（arXiv comment）",
+      "venue": "AAAI 2027（Main Technical Track；arXiv 评论）",
+      "authors": "Zhouyuan Xu, Chen Yang, Haoyang Zhao, Youquan He, Jiansheng Fan, Chen Wang",
+      "institutions": "Tsinghua University",
+      "domain": "核心",
+      "tags": [
+        "核心",
+        "图示到代码",
+        "技术图纸",
+        "智能体",
+        "结构数字资产"
+      ],
+      "abstract_zh": "既有建筑的可计算结构数字资产，为具身智能体环境、有物理依据的世界建模和全生命周期数字孪生提供物理基底。从扫描图纸构建这些资产仍然主要依靠人工，因为结构关系分布在高分辨率、信息密集的图幅中，并由图形、文本、表格和跨视图约定共同编码。整幅缩小会掩盖细粒度结构线索，而穷尽式的高细节阅读会超出有限的视觉上下文和推理预算，并割裂跨图幅的解释。我们提出 BlueprintAgent v2，它结合工具增强的局部阅读与异构图纸解释，构建具有显式拓扑和物理属性的项目级三维资产。它把资产规格编译为关系需求；这些需求的稳定标识引导选择性检查、限定被授权的修订，并触发对受影响关系的重新验证，从而闭合从图纸感知到可验证资产完成的回路。在条件匹配的 50 个土木工程项目上，BlueprintAgent v2 的项目级关系 F1 为 0.926，比 v1 式反应型智能体绝对提升 0.165。得到的结构数字资产保留可追溯的来源链接，并可确定性地编译为 OpenSees 模型。",
+      "notes": "图示到可执行模型：从扫描的结构技术图纸构建项目级三维结构资产，资产再由确定性编译器写成 OpenSees 的 .tcl 有限元模型。作者结论：用带稳定标识的关系需求来协调检查、修订和复核，项目级关系 F1 达到 0.926，高于 v1 式反应型智能体。与清单中的 DraftForge、DraftCAD-Bench 同属工程图纸到可执行模型，但对象是建筑结构图纸，输出先是可追溯的结构资产，再编译为分析代码。arXiv 评论标注 AAAI-27 Main Technical Track 录用。",
+      "url": "https://arxiv.org/abs/2612.26617"
+    },
+    {
+      "id": "3dscenebench",
+      "title": "3DSceneBench: Can Coding Agents Build Functional and Versatile 3D Worlds?",
+      "date": "2026-12-16",
+      "date_display": "2026-12-16（预印本挂出；2026-12-17 arXiv 公告列出）",
+      "date_kind": "preprint_posted",
+      "status": "预印本",
+      "venue": "预印本（arXiv）",
+      "authors": "Yani Zhang, Xinyu Wang, Hanwei Wu, Jindu Wang, Evan Sun, Wenkai Li, Siyuan Luo, Xinyuan Fu, Zonglin Di, Yiyou Sun, Yi Zhu",
+      "institutions": "Prana Labs, University of California, Berkeley",
+      "domain": "核心",
+      "tags": [
+        "核心",
+        "视觉到代码",
+        "编码智能体",
+        "三维场景",
+        "基准评测"
+      ],
+      "abstract_zh": "编码智能体能否构建一个支持场景中多种活动的模拟世界？现有基准往往评估外观，或评估场景对单一事件的复现程度。我们提出 3DSceneBench，其隐藏测试作用于同一个提交的世界，范围从单次物理交互到多阶段任务，并将每次结果与人工核验的参考世界中的结果进行比较。该基准覆盖七个类别共 49 个整屋场景，包含 14,219 个物体、471 个公开任务和 36,871 个物体测试。在十个模型中，表现最好的系统外观得分为 79.3、几何得分为 62.1，但功能得分仅为 42.1；领先的智能体完整完成的任务约为四分之一。它们损失的大约一半来自找不到可作用物体的测试，主要原因是该物体从未被构建；而它们确实构建出的物体，往往在一种用法上有效、在另一种用法上失败。进展应当以同一个世界在无需重建的情况下能多可靠地支持其活动来衡量，这是在该世界中训练和评估策略的前提。",
+      "notes": "视觉到代码：编码智能体接收参考世界渲染出的带位姿图片和公开任务描述，把世界写成代码，再渲染、仿真并检查后提交。作者结论：外观和几何得分明显高于功能得分，约一半失分来自物体未被构建，已构建物体也常只能支持部分用法。与清单中的 CAESR-Bench、4DCodeArena 同属编码智能体构建可执行三维世界，这里把「同一世界能否支持多种活动」单独作为功能评测。",
+      "url": "https://arxiv.org/abs/2612.25847"
+    },
+    {
+      "id": "worldmax",
+      "title": "WorldMax: Agentic Long Video Generation from a Code World",
+      "date": "2026-12-16",
+      "date_display": "2026-12-16（预印本挂出；2026-12-17 arXiv 公告列出）",
+      "date_kind": "preprint_posted",
+      "status": "预印本",
+      "venue": "预印本（arXiv）",
+      "authors": "Renhua Ding, Jingwen Zhang, Xiao Yang, Kun He, Zhengwei Fang, Kang Zhao",
+      "institutions": "Huazhong University of Science and Technology, Tsinghua University, Xidian University",
+      "domain": "核心",
+      "tags": [
+        "核心",
+        "代码到视觉",
+        "视频生成",
+        "多智能体",
+        "代码世界"
+      ],
+      "abstract_zh": "长视频生成对自动电影制作具有很大潜力。然而，现有流程主要通过生成的视觉帧传递跨镜头状态，难以在镜头之间保持连贯的三维世界演化，其并行调度也依赖从文本中启发式推断的镜头依赖关系。我们提出 WorldMax，一个多智能体框架，借助持久且可执行的代码世界，将长视频生成从剧本写作和世界构建一直自动化到镜头规划和视频合成。我们的系统探索表明，粗糙的代理视频足以传达精确的几何与运动约束，而其他信息，例如细致的静态外观和语义动作，可以通过参考图像和文本传达。基于这些发现，我们为这种三通道分工设计了专门的智能体技能。此外，WorldMax 根据三维场景中共享的可见前景内容，确定性地推导镜头依赖关系。由低重叠剪辑分隔的镜头可以并行生成，而重叠较高的剪辑需要顺序生成，并将前一镜头的最后一帧作为外观参考。在 ViMax-Bench 上的实验表明，WorldMax 在长时程一致性、调度效率和视频质量上优于现有方法。代码将公开发布。",
+      "notes": "代码到视觉：多智能体从用户前提扩写剧本，由 World Coder 构建持久、可执行的代码世界，再用代理视频、参考图像和文本引导长视频合成。输入主要是文本前提，不是截图或图纸。作者结论：粗糙代理视频足以传达几何与运动约束，并按场景中共享的可见前景确定性安排镜头依赖，从而在 ViMax-Bench 上提升长时程一致性、调度效率和视频质量。与清单中的 Video-Coder、Design2Real 同属用可执行代码约束视频生成。",
+      "url": "https://arxiv.org/abs/2612.25832"
+    },
+    {
+      "id": "articulated-motion-program",
+      "title": "Agentic Programming of Articulated Motion for Video Authoring and Editing",
+      "date": "2026-12-15",
+      "date_display": "2026-12-15（预印本挂出；2026-12-17 arXiv 公告列出）",
+      "date_kind": "preprint_posted",
+      "status": "预印本",
+      "venue": "预印本（arXiv）",
+      "authors": "Maxwell Jones, Ashley Hu, Ruslan Salakhutdinov, Jun-Yan Zhu, Fabian Caba Heilbron, Josef Sivic, Cusuh Ham, Bryan Russell",
+      "institutions": "Carnegie Mellon University, Adobe, Czech Technical University in Prague",
+      "domain": "核心",
+      "tags": [
+        "核心",
+        "视觉到代码",
+        "代码到视觉",
+        "视频生成",
+        "运动程序"
+      ],
+      "abstract_zh": "近期的视频生成模型能够根据图像和语言生成引人注目的运动，但要遵循场景中精确的关节动作序列仍然困难。现有的运动控制方式，例如三维包围盒，并不规定关节部件之间的相对运动；而直接的视频编辑可能改变本应保持不变的运动和场景内容，或者根本无法完成编辑。我们提出一种方法，把场景和运动表示为可执行的三维程序，并在多次编辑之间保留该程序。给定一张场景照片、一张角色图像和一段运动描述，一个借助视觉工具的大语言模型智能体构建场景，并编写角色的关节运动。视频模型根据该程序的渲染结果和场景参考来合成最终视频。后续指令先修改同一个程序，再重新渲染视频，从而对底层运动做局部修改。为帮助智能体写出接触关系和时序合适的运动，我们检索程序化运动代码作为上下文示例，再由智能体将其适配到角色和场景。为评估该方法，我们提出 ComplexMotionIndoors，一个面向基于场景的运动生成和连续编辑、包含多种关节主体的新基准。在用户研究中，相对于直接的视频生成与编辑，该方法将生成时的提示遵循率从 81.9% 提升到 91.5%，将编辑成功率从 21.0% 提升到 78.1%，同时更好地保留未受影响的视频内容。与包围盒控制和神经运动编写相比，该方法分别在几何控制符合度和运动自然度上明显更高。",
+      "notes": "视觉到代码再代码到视觉：给定场景照片、角色图像和运动描述，借助视觉工具的智能体写出可执行三维程序；视频模型根据程序渲染和场景参考生成视频，后续编辑修改同一程序。作者在用户研究中报告，生成提示遵循率和编辑成功率都高于直接视频生成与编辑，且更能保留未改动内容。与清单中的 Design2Real、Video-Coder 对照，可看「保留并局部修改程序」是否比直接改视频更适合连续编辑。",
+      "url": "https://arxiv.org/abs/2612.25288"
+    },
+    {
+      "id": "auraworld",
+      "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+      "date": "2026-12-16",
+      "date_display": "2026-12-16（预印本挂出；2026-12-17 arXiv 公告列出）",
+      "date_kind": "preprint_posted",
+      "status": "预印本",
+      "venue": "预印本（arXiv）",
+      "authors": "Yaqi Zhao, Zeyue Tian, Lin Wang, Mingzhe Zheng, Mengtian Li, Weijia Chen, Ziyu Wan, Qifeng Chen, Hongyu Liu",
+      "institutions": "The Hong Kong University of Science and Technology, Noiz AI, Shanghai University",
+      "domain": "启发",
+      "tags": [
+        "启发",
+        "世界模型",
+        "代码世界模型",
+        "智能体",
+        "代码到视觉"
+      ],
+      "abstract_zh": "在代码驱动的世界模型中，编码智能体把世界写成可执行程序，其粗糙的代理视频引导视频扩散模型生成逼真的观察。作为这个世界的创建者，智能体应当负责观察它、修订它，并使其越来越逼真、越来越忠实于预期设计。我们提出 AuraWorld，一种面向自演化代码世界模型的智能体 harness。在其中，智能体利用自身的编码和审查能力，持续改进负责渲染代码所定义世界的视频扩散模型。具体而言，该 harness 把智能体置于世界创建的中心，为每个世界优化一个专用渲染器，使渲染器适应智能体的设想。从单张参考图像出发，智能体先构建带有经过验证的任务代理的可执行世界，然后在多轮迭代中训练一个轻量的、针对该世界的适配器。每一轮中，当前渲染器生成与代理视频的配对，智能体对其进行审查和修复，以整理训练数据。通过在每一轮根据诊断出的弱点去处理越来越难的任务，渲染器逐步实现智能体所设想的世界。大量评估表明，AuraWorld 在控制保真度、世界一致性和整体质量上持续优于现有的代码驱动世界模型和交互式视频世界模型。",
+      "notes": "启发·世界模型：从单张参考图像出发，编码智能体先写出可执行世界，再通过审查和修复渲染结果，为该世界训练专用的视频渲染适配器。作者结论：这种以智能体为中心、逐世界优化渲染器的做法，在控制保真度、世界一致性和整体质量上优于现有代码驱动和交互式视频世界模型。合理推断：与清单中的 WorldDraft、CSVR、Just-in-Time Worlds 同属「代码规定世界、视频模型负责渲染」，但这里进一步让智能体用审查结果改进渲染器。待验证假设：这种「写代码—渲染—审查—再训练渲染器」的闭环，能否用于截图/UI 到代码后的渲染校验与迭代修复。",
+      "url": "https://arxiv.org/abs/2612.26709"
+    },
     {
       "id": "draftforge",
       "title": "DraftForge: Dimensioned Engineering Drawings to CadQuery",
