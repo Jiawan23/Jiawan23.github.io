@@ -2,8 +2,8 @@
   "title": "AI 新闻清单",
   "canvas_id": "38510c72-3bcf-4e31-8e22-4069a7024387",
   "page_url": "https://cursor.com/canvas/store-fe243b15-fc3d-474b-917b-f092815fc07d/38510c72-3bcf-4e31-8e22-4069a7024387",
-  "updated_at": "2026-12-18 07:20 (Asia/Shanghai)",
-  "coverage": "2026-12-08 至 2026-12-18",
+  "updated_at": "2026-12-21 07:30 (Asia/Shanghai)",
+  "coverage": "2026-12-08 至 2026-12-20",
   "fields": [
     "id",
     "date",
@@ -16,6 +16,149 @@
     "note"
   ],
   "items": [
+    {
+      "id": "n20261220-01",
+      "date": "2026-12-20",
+      "title": "美国参议院一致通过加强 AI 芯片出口管制的法案包，送交众议院",
+      "tag": "政策",
+      "importance": "高",
+      "summary": "美国参议院在周末的通宵会期中以一致同意方式通过加强 AI 芯片出口管制的法案包，内容包含 AI Overwatch Act、Chip Security Act 和 MATCH Act 的相关条款；据知情人士，法案还包含 Blade 法案和提高出口管制处罚的 ECRA Penalty Increase Act。背景是英伟达芯片流入中国的调查，以及商务部长 Lutnick 此前在参议院银行委员会受到的质询。法案包随后送交众议院；众议院计划在美东时间 12 月 21 日以暂停规则程序表决，需要三分之二多数。截至上海时间 12 月 21 日早上，众议院尚未表决。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "note": "AP 称参议院于美东时间周日（12 月 20 日）凌晨无异议通过，折合上海时间为 12 月 20 日下午，故记为 12 月 20 日。CNBC 报道发布于美东时间 12 月 20 日 12:39，折合上海时间 12 月 21 日 01:39。参议院通过的法案文本当时未立即公开。AP：https://apnews.com/article/nvidia-lutnick-huang-export-controls-ai-chips-154d0d0aa1d72b540fdd49ca5e1e7cac"
+    },
+    {
+      "id": "n20261220-02",
+      "date": "2026-12-20",
+      "title": "OpenAI 称其内部模型证明了 Birch–Swinnerton-Dyer 猜想的秩部分，并公开约 900 页文稿与 Lean 形式化",
+      "tag": "公司",
+      "importance": "中",
+      "summary": "OpenAI 称一个未公开的内部模型证明了有理数域上椭圆曲线的 Birch–Swinnerton-Dyer 猜想中的秩等式，即秩等于 L 函数在 s=1 处的零点阶数；该猜想是克雷数学研究所七个千禧年大奖难题之一。公司于 12 月 19 日（美国时间）在公开数学仓库 openai/math 发布主文稿、三篇配套论文及 Lean 形式化，配套结果涉及 Tate–Shafarevich 群有限性、椭圆曲线 L 函数的黎曼猜想和正特征下除子的 Tate 猜想。主文稿完整的 BSD 公式中的首项系数在一般情况下仍未确定。结果尚未经过同行评审，克雷数学研究所也尚未认定。",
+      "source": "OpenAI（GitHub）",
+      "url": "https://github.com/openai/math/pull/10",
+      "note": "GitHub 上的合并请求创建于 UTC 12 月 20 日 01:18，折合上海时间 12 月 20 日 09:18，故记为 12 月 20 日。The Next Web 指出，提交该请求的 OpenAI 员工称自己没有在本地运行 Lean 或 Comparator 检查；外部独立核验情况未由 OpenAI 确认。The Next Web：https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof"
+    },
+    {
+      "id": "n20261220-03",
+      "date": "2026-12-20",
+      "title": "FT：贷款方收紧对 OpenAI 的融资条件，部分贷款期限据报由五年缩至三年",
+      "tag": "公司",
+      "importance": "中",
+      "summary": "英国《金融时报》援引知情人士称，贷款方因对 OpenAI 偿债能力的担忧上升，正在对其施加更严格的融资条件，其中包括缩短贷款期限。路透转述称，OpenAI 要么拿出收入增长的拐点，要么出售算力以满足合同承诺。报道还提到，The Information 此前称 OpenAI 2026 年现金消耗预计达 450 亿美元，高于此前预计的 250 亿美元，2027 年还将再消耗约 400 亿美元。路透表示无法立即核实该报道，OpenAI 未立即回应置评。",
+      "source": "路透（转述 FT）",
+      "url": "https://www.investing.com/news/stock-market-news/openai-faces-harsher-demands-from-lenders-ft-reports-5097012",
+      "note": "路透稿发布于 12 月 20 日 07:03，页面未标明时区；读懂AI时代将相关快讯记在北京时间 12 月 21 日 00:43，因此上海日期可能是 12 月 20 日或 21 日，此处按报道日 12 月 20 日记录。「五年缩至三年」来自多家转述 FT 的报道，路透原文只说贷款期限缩短。FT 原文：https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f"
+    },
+    {
+      "id": "n20261220-04",
+      "date": "2026-12-20",
+      "title": "华硕董事长施崇棠证实，华硕已主动暂停向东南亚 D:1 国家组别的部分 AI 服务器项目出货",
+      "tag": "算力",
+      "importance": "中",
+      "summary": "华硕董事长施崇棠 12 月 20 日在公司尾牙活动上受访时澄清，并不存在英伟达对华硕暂停出货一事；但华硕已针对东南亚属于美国出口管制 D:1 国家组别的项目主动暂停出货，并正在申请核准，同时把产能优先供应欧美云端客户。他说目前华硕 AI 服务器订单与客户仍在快速扩展。美国《出口管理条例》中的 D:1 国家组别指基于国家安全理由受到出口管制的地区。",
+      "source": "中央社",
+      "url": "https://www.cna.com.tw/news/afe/202612200140.aspx",
+      "note": "中央社 2026/12/20 19:30（台北时间，与上海时区相同）发布。"
+    },
+    {
+      "id": "n20261219-01",
+      "date": "2026-12-19",
+      "title": "Google 发布 Gemini Helium，接替 Gemini 4 Hydrogen，主打速度与效率",
+      "tag": "产品",
+      "importance": "高",
+      "summary": "Google 推出 Gemini Helium，用于接替一个月前发布的 Gemini 4 Hydrogen，面向高并发工作流、并行子智能体和日常复杂任务。定价为每百万 token 输入 1.5 美元、输出 7.5 美元，上下文窗口 100 万 token。Google 称在默认思考档位下，Helium 达到 Hydrogen 的最高智能评分，同时输出 token 消耗减少 40% 以上；在 xhigh 档位下编程回合完成速度最高提升至 2 倍。Google 引用的 Artificial Analysis Intelligence Index v5.1 中，Helium 在 xhigh 档位得 55 分，Hydrogen 为 50 分。开发者可通过 Gemini API、Google AI Studio 和 Antigravity 调用，Gemini App 用户也可使用。",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/044/345.htm",
+      "note": "IT之家 2026/12/19 00:46 报道，故记为 12 月 19 日。性能数据为 Google 公布。Google 官方博客：https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ 。GitHub 同日宣布 Copilot 的 Pro、Pro+、Max、Business 和 Enterprise 全面可用 Helium。"
+    },
+    {
+      "id": "n20261219-02",
+      "date": "2026-12-19",
+      "title": "OpenAI 发布支持全双工视频的语音模型 GPT-Live-1.2，成为 ChatGPT 付费用户的默认语音模型",
+      "tag": "产品",
+      "importance": "高",
+      "summary": "OpenAI 发布 GPT-Live-1.2，把全双工架构从音频扩展到实时视频，使 ChatGPT 能同时听、说、看，可用于分步指导、实时反馈、翻译文字和屏幕共享。该模型成为 Plus、Pro、Business 和 Enterprise 用户在 ChatGPT 中的默认语音模型，iOS 和 Android 应用支持实时视频和屏幕共享，也用于 Codex 的语音和与 dot 的通话。Free 和 Go 用户的默认语音模型为 GPT-Live-1.2 Quip。ChatGPT 新增 15 种语音，开发者也可通过 OpenAI API 使用包括全双工视频在内的能力。",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "note": "OpenAI 页面日期为 12 月 18 日；IT之家称北京时间 12 月 19 日凌晨发布，并于 2026/12/19 01:00 报道，故按上海时间记为 12 月 19 日。IT之家：https://www.ithome.com/1/044/346.htm"
+    },
+    {
+      "id": "n20261219-03",
+      "date": "2026-12-19",
+      "title": "美国商务部将 47 家实体列入实体清单，包括 Megaspeed 印尼业务和三家日本 AI 相关公司",
+      "tag": "政策",
+      "importance": "高",
+      "summary": "美国商务部工业与安全局将 47 家公司列入实体清单，其中包括新加坡云服务商 Megaspeed 的印尼业务；Megaspeed 正因涉嫌把英伟达芯片转运到中国接受调查。列入清单的还有东京的 Ubitus、Visual Technology 和 NHP Solution 三家公司，其中 Ubitus 在 2024 年获得英伟达投资。商务部称，这些新增是因为相关实体存在参与把先进计算商品转移到受关注最终用途和最终用户的重大风险，并称其中部分实体涉嫌把用于开发前沿超级智能的先进半导体和服务器转移给未经授权的最终用户。此举发生在商务部长 Lutnick 就出口管制执法受到参议院质询的次日。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+      "note": "CNBC 发布于美东时间 12 月 18 日 12:49，折合上海时间 12 月 19 日 01:49，故记为 12 月 19 日。三家日本公司属于同一批 47 家，不另列条目。日本时报：https://www.japantimes.co.jp/business/2026/12/20/companies/japanese-firms-us-export-control-list/"
+    },
+    {
+      "id": "n20261219-04",
+      "date": "2026-12-19",
+      "title": "Anthropic 宣布从下一代 Opus 起阻止 Claude 被用于大语言模型预训练研究，内部研究模型不受限",
+      "tag": "安全",
+      "importance": "高",
+      "summary": "Anthropic 联合创始人、负责扩展官 Sam McCandlish 发文称，从下一代 Opus 模型开始，将阻止把 Claude 用于预训练研究，即构建大语言模型的第一阶段。限制默认适用于所有用户，被拦截的请求会公开回退到较早的 Claude 模型。针对金融模型、推荐系统、反欺诈工具等非大语言模型的编程和机器学习工作不在限制范围内，内部研究模型也不受这些限制。Anthropic 称，自 Claude Fable 5.2 以来还调整了公开模型的训练方式，以减缓新模型在大语言模型研发上的能力提升，目标是不让这些模型在该领域大幅超越 Claude Opus 5.5。该决定随后引发外界对安全动机与竞争影响的争论。",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "note": "Anthropic 页面日期为 12 月 18 日；CNBC 称文章于美东时间周五晚发布，新京报 2026-12-19 11:02 报道，聚合站最早相关报道为美西时间 12 月 18 日 18:46，折合上海时间 12 月 19 日 10:46，故记为 12 月 19 日。限制将从尚未发布的下一代 Opus 开始。CNBC：https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+    },
+    {
+      "id": "n20261219-05",
+      "date": "2026-12-19",
+      "title": "王毅宣布世界人工智能合作组织在上海正式投入实体化运行",
+      "tag": "政策",
+      "importance": "高",
+      "summary": "2026 年 12 月 19 日，外交部长王毅在上海出席世界人工智能合作组织理事会全体会议时表示，该组织今天正式投入实体化运行。他提出四点建议：与联合国框架内的人工智能治理进程相辅相成；加强供需对接、共建开源生态；加强技术监测、风险预警和应急响应，构筑保障人工智能安全的政策框架和技术护栏；把技术普惠摆在首要位置，帮助成员国提升能力。",
+      "source": "外交部",
+      "url": "https://www.mfa.gov.cn/wjdt_674879/wjbxw_674885/202612/t20261219_12082981.shtml",
+      "note": "外交部页面时间为 2026-12-19 20:47。"
+    },
+    {
+      "id": "n20261219-06",
+      "date": "2026-12-19",
+      "title": "Meta 发布 300 亿参数开放权重模型 Muse Glimmer 1.5，可在单张消费级显卡上本地运行",
+      "tag": "产品",
+      "importance": "中",
+      "summary": "Meta 发布 Muse Glimmer 1.5，这是一个 300 亿参数的稠密多模态模型，原生支持图像和视频输入，面向本地智能体和编程任务，可在配备单张消费级显卡的 Mac 或 PC 上运行。模型以 Apache 2.0 许可在 dev.meta.ai 和 Hugging Face 提供，并提供量化版本；Meta 同时开源了本地推理包 muse-inference。IT之家援引测评称，其 DeepSWE v1.1 编码得分从 1.0 版的 4.4 升至 74.1。",
+      "source": "Meta AI Research",
+      "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "note": "Meta 页面日期为 12 月 18 日；聚合站最早相关报道为美西时间 12 月 18 日 13:44，折合上海时间 12 月 19 日 05:44，IT之家 2026/12/19 13:39 报道并称 Meta 于 12 月 18 日（美国时间）发布，故按上海时间记为 12 月 19 日。IT之家：https://www.ithome.com/1/044/486.htm"
+    },
+    {
+      "id": "n20261219-07",
+      "date": "2026-12-19",
+      "title": "Anthropic 股价单日上涨约 12%，收盘市值首次突破 2 万亿美元",
+      "tag": "公司",
+      "importance": "中",
+      "summary": "Anthropic 股价在美东时间 12 月 18 日周五收涨约 12%，公司市值首次收于 2 万亿美元以上，此前连续六个交易日上涨。Anthropic 于 11 月上市，上市时市值约 1.8 万亿美元。CNBC 称公司将于周一纳入纳斯达克 100 指数。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+      "note": "CNBC 发布于美东时间 12 月 18 日 16:24，折合上海时间 12 月 19 日 05:24，故记为 12 月 19 日。"
+    },
+    {
+      "id": "n20261219-08",
+      "date": "2026-12-19",
+      "title": "美国能源部橡树岭国家实验室启用 Lux 超级计算机，为 Genesis Mission 首台投入使用的超级计算机",
+      "tag": "算力",
+      "importance": "中",
+      "summary": "美国能源部长 Chris Wright、AMD CEO 苏姿丰和 HPE 代表等在田纳西州橡树岭国家实验室出席剪彩，庆祝 Lux SI + HPC 超级计算机正式部署。AMD 称 Lux 是支持美国能源部 Genesis Mission 的首台专用 AI 超级计算机，该计划旨在用 AI 加速科学发现。Lux 由 HPE 和 AMD 建设。",
+      "source": "AMD Newsroom",
+      "url": "https://newsroom.amd.com/news/powered-by-amd-the-lux-supercomputer-accelerates-us-science-and-sovereign-ai/",
+      "note": "AMD 页面日期为 12 月 18 日。公开的直播安排为美国中部时间 12 月 18 日 10:00 开始，折合上海时间 12 月 19 日 00:00，故记为 12 月 19 日。"
+    },
+    {
+      "id": "n20261218-09",
+      "date": "2026-12-18",
+      "title": "CNBC：英伟达要求 AI 云服务商审查下游客户，并直接向英伟达报告涉嫌违反出口管制的行为",
+      "tag": "算力",
+      "importance": "中",
+      "summary": "CNBC 看到的合规文件显示，英伟达要求被称为 neocloud 的 AI 算力服务商，把已知或涉嫌违反美国新出口管制的行为直接报告给英伟达；服务商还需要审查在其直接客户下游使用算力的公司，并按要求向英伟达提供审查记录。这些文件是在美国 11 月 19 日出台限制中国远程访问先进 AI 芯片的新规之后发给云服务商的。两位知情人士预计，新增合规检查会导致部分英伟达芯片出货延迟。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+      "note": "CNBC 发布于美东时间 12 月 18 日 08:21，折合上海时间 12 月 18 日 21:21，晚于当天早上的筛选，故本次补录。"
+    },
     {
       "id": "n20261218-01",
       "date": "2026-12-18",
