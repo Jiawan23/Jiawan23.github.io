@@ -1,8 +1,75 @@
 {
-  "updated_at": "2026-12-19T09:25:00+08:00",
+  "updated_at": "2026-12-22T07:16:00+08:00",
   "timezone": "Asia/Shanghai",
-  "source_note": "Verified from arXiv abs pages, ACL Anthology, PMLR, RSS 2025 site, conference comments, and COLM 2025 accepted-papers page (2026-12-12). Institutions marked 未核实 when not clearly listed. Prior entries retained; added papers listed in the Friday 11 December 2026 arXiv announcement. Saturday 2026-12-12 status tracking verified publication/acceptance for Video2Code (EMNLP 2026), UIBenchKit (ASE 2026), Code2World (NeurIPS 2026), CoAct-1 (ICLR 2026), Magma (CVPR 2025), pi0.5 (CoRL 2025 / PMLR 305), M2-Coder (ICML 2026), and Beyond NL2Code (TMLR August 2026). 2026-12-15: added 6 papers listed in the Monday 14 December 2026 arXiv announcement (posted 2026-12-11): SCHetch, LedgerSVG, GenByCode, DraftCAD-Bench (核心); DashWorld, CoWISE (启发). Verified from arXiv abs pages and PDF first pages. 2026-12-16: added 8 papers listed in the Tuesday 15 December 2026 arXiv announcement: Code-as-VAE, 4DCodeArena, Procedural VFX Generation with AI Agents, SeeFixBench, Dust, ArtiLogic, CAESR-Bench (核心); JiT-World (启发). Also backfilled 2 earlier papers whose COLM 2026 proceedings records were registered in Crossref on 2026-12-15 and were not previously listed: FronTalk (arXiv 2025-12-05) and OpusAnimation (arXiv 2025-10-02). Verified from arXiv abs pages, HTML/PDF first pages, and Crossref. 2026-12-17: added 7 papers listed in the Wednesday 16 December 2026 arXiv announcement (posted 2026-12-14 to 2026-12-15): DraftForge, SELFPro, Unlimited SVG, MATE-CAD, Design2Real, NumCAD (核心); CSVR (启发). Also backfilled Raven (arXiv 2612.23051), posted 2026-10-19 but first listed as a cs.HC new submission in the 2026-12-16 announcement. Verified from arXiv abs pages, PDF first pages, and arXiv API. 2026-12-18: added 6 papers listed in the Thursday 17 December 2026 arXiv announcement (posted 2026-12-15 to 2026-12-16): Image to Code to Image, BlueprintAgent v2, 3DSceneBench, WorldMax, Agentic Programming of Articulated Motion for Video Authoring and Editing (核心); AuraWorld (启发). Verified from arXiv abs pages and PDF first pages. BlueprintAgent v2 acceptance is from the arXiv comment. 2026-12-19: added 4 papers listed in the Friday 18 December 2026 arXiv announcement: Vector Graphics Generation survey (arXiv 2612.27804, posted 2026-12-17; previously deferred IEEE TVCG paper, now with abstract and Accepted by TVCG in the arXiv comment), DriveMirror, PromptMorph (cs.HC new submission; arXiv journal_ref gives the 2025 Springer FMA 2024 book chapter) (核心); UX-JEPA (启发). Also backfilled 6 earlier papers not previously listed: AI-Driven Web Design Automation review (Journal of Web Engineering, published 2026-12-16, Crossref registered 2026-12-17), and five CVPR 2026 papers whose Crossref records were registered on 2026-12-18: MM-ReCoder, GeoTikzBridge, CME-CAD, Widget2Code, DuetSVG. Verified from arXiv abs pages, PDF first pages, CVF open access pages, the journal page, and Crossref. Saturday status tracking: MulFCoder updated from 已录用/会议 to 已发表/会议 ICML 2026 (PMLR 306, published 2026-09-29); SELFPro v2 (2026-12-17) differs from v1 only in the version stamp. 2026-12-19 Saturday status recheck (about 09:20 Asia/Shanghai): Vector Graphics Generation survey updated from 已录用 IEEE TVCG to 已发表 IEEE TVCG Early Access (IEEE Xplore early access, online 2026-12-16, volume PP); other preprint and accepted entries unchanged.",
+  "source_note": "Verified from arXiv abs pages, ACL Anthology, PMLR, RSS 2025 site, conference comments, and COLM 2025 accepted-papers page (2026-12-12). Institutions marked 未核实 when not clearly listed. Prior entries retained; added papers listed in the Friday 11 December 2026 arXiv announcement. Saturday 2026-12-12 status tracking verified publication/acceptance for Video2Code (EMNLP 2026), UIBenchKit (ASE 2026), Code2World (NeurIPS 2026), CoAct-1 (ICLR 2026), Magma (CVPR 2025), pi0.5 (CoRL 2025 / PMLR 305), M2-Coder (ICML 2026), and Beyond NL2Code (TMLR August 2026). 2026-12-15: added 6 papers listed in the Monday 14 December 2026 arXiv announcement (posted 2026-12-11): SCHetch, LedgerSVG, GenByCode, DraftCAD-Bench (核心); DashWorld, CoWISE (启发). Verified from arXiv abs pages and PDF first pages. 2026-12-16: added 8 papers listed in the Tuesday 15 December 2026 arXiv announcement: Code-as-VAE, 4DCodeArena, Procedural VFX Generation with AI Agents, SeeFixBench, Dust, ArtiLogic, CAESR-Bench (核心); JiT-World (启发). Also backfilled 2 earlier papers whose COLM 2026 proceedings records were registered in Crossref on 2026-12-15 and were not previously listed: FronTalk (arXiv 2025-12-05) and OpusAnimation (arXiv 2025-10-02). Verified from arXiv abs pages, HTML/PDF first pages, and Crossref. 2026-12-17: added 7 papers listed in the Wednesday 16 December 2026 arXiv announcement (posted 2026-12-14 to 2026-12-15): DraftForge, SELFPro, Unlimited SVG, MATE-CAD, Design2Real, NumCAD (核心); CSVR (启发). Also backfilled Raven (arXiv 2612.23051), posted 2026-10-19 but first listed as a cs.HC new submission in the 2026-12-16 announcement. Verified from arXiv abs pages, PDF first pages, and arXiv API. 2026-12-18: added 6 papers listed in the Thursday 17 December 2026 arXiv announcement (posted 2026-12-15 to 2026-12-16): Image to Code to Image, BlueprintAgent v2, 3DSceneBench, WorldMax, Agentic Programming of Articulated Motion for Video Authoring and Editing (核心); AuraWorld (启发). Verified from arXiv abs pages and PDF first pages. BlueprintAgent v2 acceptance is from the arXiv comment. 2026-12-19: added 4 papers listed in the Friday 18 December 2026 arXiv announcement: Vector Graphics Generation survey (arXiv 2612.27804, posted 2026-12-17; previously deferred IEEE TVCG paper, now with abstract and Accepted by TVCG in the arXiv comment), DriveMirror, PromptMorph (cs.HC new submission; arXiv journal_ref gives the 2025 Springer FMA 2024 book chapter) (核心); UX-JEPA (启发). Also backfilled 6 earlier papers not previously listed: AI-Driven Web Design Automation review (Journal of Web Engineering, published 2026-12-16, Crossref registered 2026-12-17), and five CVPR 2026 papers whose Crossref records were registered on 2026-12-18: MM-ReCoder, GeoTikzBridge, CME-CAD, Widget2Code, DuetSVG. Verified from arXiv abs pages, PDF first pages, CVF open access pages, the journal page, and Crossref. Saturday status tracking: MulFCoder updated from 已录用/会议 to 已发表/会议 ICML 2026 (PMLR 306, published 2026-09-29); SELFPro v2 (2026-12-17) differs from v1 only in the version stamp. 2026-12-19 Saturday status recheck (about 09:20 Asia/Shanghai): Vector Graphics Generation survey updated from 已录用 IEEE TVCG to 已发表 IEEE TVCG Early Access (IEEE Xplore early access, online 2026-12-16, volume PP); other preprint and accepted entries unchanged. 2026-12-22: added 3 papers listed in the Monday 21 December 2026 arXiv announcement (posted 2026-12-18 UTC): IterUI, DiffBench, ExecWorld (核心). Verified from arXiv abs pages, arXiv API, and HTML versions.",
   "papers": [
+    {
+      "id": "iterui-ui-to-code",
+      "title": "IterUI: Learning DOM-Grounded Local Visual Code Editing for UI-to-Code",
+      "date": "2026-12-18",
+      "date_display": "2026-12-18（预印本挂出；2026-12-21 arXiv 公告列出）",
+      "date_kind": "preprint_posted",
+      "status": "预印本",
+      "venue": "预印本（arXiv）",
+      "authors": "Guanzhong He, Yunjia Qi, Zhen Yang, Bin Xu, Lei Hou, Juanzi Li",
+      "institutions": "Tsinghua University (Department of Computer Science and Technology)",
+      "domain": "核心",
+      "tags": [
+        "核心",
+        "UI到代码",
+        "截图到代码",
+        "视觉反馈",
+        "局部代码编辑",
+        "强化学习"
+      ],
+      "abstract_zh": "视觉语言模型（VLM）能够从 UI 截图生成可执行网页，但要纠正其中剩余的视觉差异仍然困难。现有的整页精炼把每次修正都当作又一次页面生成，使局部视觉错误与应对它负责的代码之间的对应关系保持隐含，还可能破坏已经正确的区域。我们转而把 UI 精炼表述为局部视觉代码编辑：每个动作把一个定位到的 DOM 组件与一次可执行的代码更新配对，其效果在整页渲染后评估。基于这一表述，我们提出 IterUI，一个闭环框架：它检测参考截图与当前渲染之间的差异，把差异定位到 DOM 组件，并根据局部视觉证据、组件代码和祖先布局上下文生成有针对性的补丁。IterUI 遮蔽非目标像素，同时保留原始图像画布，从而保留视觉修正所需的位置和尺度信息。每个补丁都会重新并入完整页面，只有通过基于渲染的验证后才被接受。由于该框架只需要可编辑源码、浏览器渲染结果和渲染后的 DOM，它也可以在不更新参数的情况下精炼现有 VLM 的输出。我们进一步在精炼轨迹上训练 IterUI-Coder-8B，并用 Group-Scored Relative Policy Optimization（GSRPO）优化其生成代码的动作；GSRPO 联合评估一组渲染候选，以构造比较式视觉奖励。在四个 UI-to-code 基准上，使用与训练奖励模型不同的测试时评判器，IterUI-Coder-8B 在所评估的开源模型中取得最高的 VLM 分数。在 UIHTML 上，IterUI 进一步把其 VLM 分数从 66.80 提升到 69.12。",
+      "notes": "截图/UI 到代码的迭代精炼：把整页重生成式修正改为「视觉差异 → DOM 组件 → 局部代码补丁 → 渲染验证」的闭环，并用 GSRPO 以成组渲染候选构造比较式视觉奖励来训练 8B 编辑模型。作者报告在四个 UI-to-code 基准上，IterUI-Coder-8B 在所评估的开源模型中 VLM 分数最高；在 UIHTML 上 IterUI 把分数从 66.80 提升到 69.12。与清单中的 VisRefiner、UI-Redline-bench 同属根据视觉差异修改 UI 代码的路线，这里强调把局部视觉错误显式对应到 DOM 组件和代码位置，并避免扰动已正确区域。",
+      "url": "https://arxiv.org/abs/2612.30813"
+    },
+    {
+      "id": "diffbench-visual-differences",
+      "title": "DiffBench: How Well Do MLLMs Understand Visual Differences?",
+      "date": "2026-12-18",
+      "date_display": "2026-12-18（预印本挂出；2026-12-21 arXiv 公告列出）",
+      "date_kind": "preprint_posted",
+      "status": "预印本",
+      "venue": "预印本（arXiv）",
+      "authors": "Yu Cheng, Wenshan Wu, Jin Jiang, Haolin Yang, Yupan Huang, Yan Xia, Lei Cui, Furu Wei",
+      "institutions": "University of Edinburgh; Microsoft Research; Peking University",
+      "domain": "核心",
+      "tags": [
+        "核心",
+        "视觉到代码",
+        "视觉差异检测",
+        "基准评测",
+        "文档图像"
+      ],
+      "abstract_zh": "视觉差异检测要求多模态大语言模型（MLLM）识别并描述图像之间的差异。它在视觉到代码中起重要作用：模型把重建出的结果与视觉参考进行比较，以指导修改。这促使我们系统评估 MLLM 检测视觉差异的能力。然而，现有基准主要关注合成伪影或以物体为中心的自然图像，对真实世界中复杂且有挑战性的差异覆盖有限。为此，我们提出 DiffBench，一个高质量基准，涵盖幻灯片、杂志和报告等真实文档中多样且非合成的视觉差异。我们进一步开发了一个自动评估框架，从四个维度评估预测：布局（页面结构）、关系（元素位置与对齐）、内容完整性（内容保留）和视觉属性（颜色、字体和形状）。GPT 和 Kimi 连续各代的持续提升表明，DiffBench 能够追踪模型进展。我们的分析显示，模型容易识别缺失元素这类明显差异，但难以发现视觉属性、布局等较不明显的差异。进一步提供元素级定位指导有助于提高检测效果。值得注意的是，与大范围变化相比，细粒度差异仍然特别困难。这些发现使 DiffBench 成为推进视觉差异检测的测试平台。",
+      "notes": "视觉到代码的反馈环节评测：基准包含 578 对参考—候选图像、12,267 处经核实的视觉差异，候选图像由视觉到代码重建生成，差异是自然共现的而非人工扰动；按布局、关系、内容完整性、视觉属性四个维度评估。作者结论：模型更擅长发现内容缺失，难以处理精确的空间关系、视觉属性和复杂布局，细粒度差异尤其困难；元素级定位指导能改善检测。附录 A 在 50 个文档案例上做图像到 HTML 重建，显式差异反馈优于无差异反馈，且效果依赖所检测差异的质量。与清单中的 VisRefiner、Who Drew That Pixel? 关注的「视觉差异如何指导代码修改」互补，这里单独评测差异检测本身。",
+      "url": "https://arxiv.org/abs/2612.30043"
+    },
+    {
+      "id": "execworld-video-to-sim",
+      "title": "ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback",
+      "date": "2026-12-18",
+      "date_display": "2026-12-18（预印本挂出；2026-12-21 arXiv 公告列出）",
+      "date_kind": "preprint_posted",
+      "status": "预印本",
+      "venue": "预印本（arXiv）",
+      "authors": "Zikai Wang, Zhilu Zhang, Zhixiong Ma, Hongzhi Zhang, Hui Li, Wangmeng Zuo",
+      "institutions": "Harbin Institute of Technology",
+      "domain": "核心",
+      "tags": [
+        "核心",
+        "视频到代码",
+        "仿真世界构建",
+        "编码智能体",
+        "执行反馈"
+      ],
+      "abstract_zh": "多模态大语言模型智能体为通过代码合成、从具身操作视频构建可用于仿真的世界提供了一种有前景的范式。然而，现有智能体主要依赖视觉检查、缺乏依据的自我评估或粗粒度的执行信号，因而难以验证相互耦合的建模假设，也难以定位错误来源。我们提出 ExecWorld，一个通过迭代的「执行—反馈—精炼」循环闭合精炼过程的智能体框架。通过在仿真中运行演示的操作任务和探测性操作任务，ExecWorld 提取关于视觉一致性、物理有效性和任务约束的结构化、量化反馈。这种多层次证据能够识别失败原因，并指导对世界表示及其相关策略进行有针对性的修订。在 Video2World 基准上的大量实验表明，ExecWorld 取得了当前最佳的 V2WScore 68.14，优于现有的自动化智能体基线，并在物理有效性和复杂操作成功率上有明显提升。",
+      "notes": "视频到代码：多模态智能体从机器人或人手操作视频出发，构建仿真世界（三维场景、机器人配置和操作任务），并把操作策略写成可执行代码；随后在 Isaac Sim 中执行演示任务和探测任务，按视觉一致性、物理有效性、任务约束三个层次给出量化反馈，再据此修订世界和策略。骨干模型为 GPT-6 Astra。作者报告在 Video2World 上取得当前最佳 V2WScore 68.14。与清单中的 DriveMirror、3DSceneBench 同属由视觉输入构建可执行三维/仿真世界；与列为启发的 PhysCoder（视频到仿真、算法级搜索与数值反馈）相近，但 ExecWorld 直接以代码合成构建世界和策略，因此归入核心。",
+      "url": "https://arxiv.org/abs/2612.31059"
+    },
     {
       "id": "vector-graphics-generation-survey",
       "title": "Vector Graphics Generation: Structured Visual Program Synthesis, Editing, and Evaluations",
