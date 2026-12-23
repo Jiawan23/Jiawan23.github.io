@@ -13,3 +13,7 @@
 ## AI 评分
 
 每次调研向清单新增论文（含回溯补录）时，同时为新条目打 AI 评分，写入 `/workspace/briefings/site-refactor/papers-extras.json` 的 `scores`，键为论文 `id`。分数为 0 到 100 的整数：按同一口径独立打两次，写入两次平均后向下取整的结果。评分口径见 `/workspace/briefings/papers/_research/scoring-rubric.md`；分数反映论文对多模态代码智能及其启发方向的研究价值，而不是新闻热度。不要改 `papers.json` 的既有字段，不要填占位分数，不要为凑分布改分，不要部署网页。
+
+## 代码仓
+
+以后新增论文（含回溯补录）时，打开论文正文、项目页并上网搜索，核实该论文自己的开源仓库；不要只看摘要。GitHub 和 Hugging Face 分开记录，两者都有就都记。Hugging Face 只记该论文自己发布的模型、数据集或 Space，不记论文引用的别人的页面。写入 /workspace/briefings/site-refactor/papers-extras.json 的 code_repos，值为对象，例如 {"github":"https://github.com/...","huggingface":"https://huggingface.co/..."}，没有的字段省略，不写成纯字符串。只写核实过的链接；只放了占位、明确写尚未发布代码的仓库不算已开源；Awesome 列表不当作代码仓。无法确认的不写入。不改 papers.json，不部署网页。
