@@ -9,3 +9,7 @@
 ## 启发方向
 
 智能体（agents：多智能体协作、agentic memory、computer-use/Web agent 评测与基础模型等）、世界模型（world models：视频/潜空间世界基础模型、代码世界模型、GUI 转移验证及其综述）、具身智能（embodied intelligence：VLA/机器人基础模型中可迁移的感知–规划–动作结构）。「等」暂不单列新方向；仿真/数字孪生并入世界模型讨论。收录标准：不是该领域全量论文，只收对多模态代码智能有可说明启发的代表工作；备注写启发，并区分作者结论、合理推断、待验证假设。每天（含周末）调研同时覆盖核心与启发；周六未发表状态跟踪仍只在 latest.md 与当天 digest 末尾追加「状态跟踪」一节。
+
+## AI 评分
+
+每次调研向清单新增论文（含回溯补录）时，同时为新条目打 AI 评分，写入 `/workspace/briefings/site-refactor/papers-extras.json` 的 `scores`，键为论文 `id`。分数为 0 到 100 的整数：按同一口径独立打两次，写入两次平均后向下取整的结果。评分口径见 `/workspace/briefings/papers/_research/scoring-rubric.md`；分数反映论文对多模态代码智能及其启发方向的研究价值，而不是新闻热度。不要改 `papers.json` 的既有字段，不要填占位分数，不要为凑分布改分，不要部署网页。
