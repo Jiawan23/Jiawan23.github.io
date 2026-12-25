@@ -2,8 +2,8 @@
   "title": "AI 新闻清单",
   "canvas_id": "38510c72-3bcf-4e31-8e22-4069a7024387",
   "page_url": "https://cursor.com/canvas/store-fe243b15-fc3d-474b-917b-f092815fc07d/38510c72-3bcf-4e31-8e22-4069a7024387",
-  "updated_at": "2026-12-24 07:30 (Asia/Shanghai)",
-  "coverage": "2026-12-08 至 2026-12-24",
+  "updated_at": "2026-12-25 07:10 (Asia/Shanghai)",
+  "coverage": "2026-12-08 至 2026-12-25",
   "fields": [
     "id",
     "date",
@@ -16,6 +16,39 @@
     "note"
   ],
   "items": [
+    {
+      "id": "n20261225-01",
+      "date": "2026-12-25",
+      "title": "特朗普称将签署限制先进 AI 芯片出口的法案，此前曾暗示可能否决",
+      "tag": "政策",
+      "importance": "高",
+      "summary": "特朗普在美国东部时间 12 月 24 日表示，将签署国会一致通过、限制先进 AI 芯片出口的法案，并称不会否决。他此前曾警告该法案可能引发大规模贸易战。他没有给出签署日期，并表示法案中许多细节由总统决定，相关出口限制实际上已经生效；美国要守住顶级芯片，其他芯片可以卖。",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2026/12/24/politics/trump-chip-bill",
+      "note": "CNN 发布时间为美国东部时间 12 月 24 日 13:15，折合上海时间 12 月 25 日 02:15，故记为 12 月 25 日。截至本次筛选，法案尚未签署。他对 NBC 表示“I'm going to sign it”，见 The Guardian：https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+    },
+    {
+      "id": "n20261224-02",
+      "date": "2026-12-24",
+      "title": "腾讯混元发布并开源 Hy4.1 flash，220B 总参数、约 12B 激活，支持 100 万 token 上下文",
+      "tag": "产品",
+      "importance": "中",
+      "summary": "腾讯混元 12 月 24 日发布并开源 Hy4.1 flash，并提供 INT4 量化版。模型总参数 2200 亿（含 635 亿 Engram 参数），每 token 激活约 120 亿，支持文字和图片输入、100 万 token 上下文。API 价格与 Hy4 flash 相同：每百万 token 输入 0.5 元、输出 2 元。电脑操作能力已在 WorkBuddy 上线，限免至 2027 年 1 月 31 日。",
+      "source": "腾讯新闻",
+      "url": "https://news.qq.com/rain/a/20261224A0A1R500",
+      "note": "权重：https://huggingface.co/tencent/Hy4.1-flash 。官方称相比 Hy4 flash 提速 25%、总 token 消耗减少 30% 以上，依据是公测用户自愿反馈，并非统一基准。"
+    },
+    {
+      "id": "n20261224-03",
+      "date": "2026-12-24",
+      "title": "SK 海力士称将在 2027 年通过管理基金投资 100 亿美元于 AI 和半导体机会",
+      "tag": "算力",
+      "importance": "中",
+      "summary": "SK 海力士在监管文件中表示，将在 2027 年通过一只管理基金，以现金分期投入 100 亿美元，寻找人工智能和半导体行业的投资机会。董事会已于前一日批准该计划。公司未披露具体投向，并称股东回报政策不变。",
+      "source": "The Star（转述路透）",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/24/sk-hynix-says-it-will-invest-us10bil-in-ai-semiconductors",
+      "note": "路透原文日期为 12 月 23 日：https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/ 。The Star 转载时间为 12 月 24 日 11:38（马来西亚时间，与上海时区相同），晚于上次筛选。"
+    },
     {
       "id": "n20261224-01",
       "date": "2026-12-24",

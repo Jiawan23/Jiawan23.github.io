@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T07:30:00+08:00",
+  "updated_at": "2026-12-25T07:10:00+08:00",
   "schema": "news-extras/v1",
   "fields": {
     "scores": "AI score 0-100 by news id; floor of the average of two independent passes (AIHOT attention score rubric)"
@@ -114,6 +114,9 @@
     "n20261222-04": 65,
     "n20261222-05": 61,
     "n20261222-06": 61,
-    "n20261222-07": 53
+    "n20261222-07": 53,
+    "n20261225-01": 80,
+    "n20261224-02": 59,
+    "n20261224-03": 51
   }
 }
