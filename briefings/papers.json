@@ -1,8 +1,121 @@
 {
-  "updated_at": "2026-12-25T07:20:00+08:00",
+  "updated_at": "2026-12-26T07:40:00+08:00",
   "timezone": "Asia/Shanghai",
-  "source_note": "Verified from arXiv abs pages, ACL Anthology, PMLR, RSS 2025 site, conference comments, and COLM 2025 accepted-papers page (2026-12-12). Institutions marked 未核实 when not clearly listed. Prior entries retained; added papers listed in the Friday 11 December 2026 arXiv announcement. Saturday 2026-12-12 status tracking verified publication/acceptance for Video2Code (EMNLP 2026), UIBenchKit (ASE 2026), Code2World (NeurIPS 2026), CoAct-1 (ICLR 2026), Magma (CVPR 2025), pi0.5 (CoRL 2025 / PMLR 305), M2-Coder (ICML 2026), and Beyond NL2Code (TMLR August 2026). 2026-12-15: added 6 papers listed in the Monday 14 December 2026 arXiv announcement (posted 2026-12-11): SCHetch, LedgerSVG, GenByCode, DraftCAD-Bench (核心); DashWorld, CoWISE (启发). Verified from arXiv abs pages and PDF first pages. 2026-12-16: added 8 papers listed in the Tuesday 15 December 2026 arXiv announcement: Code-as-VAE, 4DCodeArena, Procedural VFX Generation with AI Agents, SeeFixBench, Dust, ArtiLogic, CAESR-Bench (核心); JiT-World (启发). Also backfilled 2 earlier papers whose COLM 2026 proceedings records were registered in Crossref on 2026-12-15 and were not previously listed: FronTalk (arXiv 2025-12-05) and OpusAnimation (arXiv 2025-10-02). Verified from arXiv abs pages, HTML/PDF first pages, and Crossref. 2026-12-17: added 7 papers listed in the Wednesday 16 December 2026 arXiv announcement (posted 2026-12-14 to 2026-12-15): DraftForge, SELFPro, Unlimited SVG, MATE-CAD, Design2Real, NumCAD (核心); CSVR (启发). Also backfilled Raven (arXiv 2612.23051), posted 2026-10-19 but first listed as a cs.HC new submission in the 2026-12-16 announcement. Verified from arXiv abs pages, PDF first pages, and arXiv API. 2026-12-18: added 6 papers listed in the Thursday 17 December 2026 arXiv announcement (posted 2026-12-15 to 2026-12-16): Image to Code to Image, BlueprintAgent v2, 3DSceneBench, WorldMax, Agentic Programming of Articulated Motion for Video Authoring and Editing (核心); AuraWorld (启发). Verified from arXiv abs pages and PDF first pages. BlueprintAgent v2 acceptance is from the arXiv comment. 2026-12-19: added 4 papers listed in the Friday 18 December 2026 arXiv announcement: Vector Graphics Generation survey (arXiv 2612.27804, posted 2026-12-17; previously deferred IEEE TVCG paper, now with abstract and Accepted by TVCG in the arXiv comment), DriveMirror, PromptMorph (cs.HC new submission; arXiv journal_ref gives the 2025 Springer FMA 2024 book chapter) (核心); UX-JEPA (启发). Also backfilled 6 earlier papers not previously listed: AI-Driven Web Design Automation review (Journal of Web Engineering, published 2026-12-16, Crossref registered 2026-12-17), and five CVPR 2026 papers whose Crossref records were registered on 2026-12-18: MM-ReCoder, GeoTikzBridge, CME-CAD, Widget2Code, DuetSVG. Verified from arXiv abs pages, PDF first pages, CVF open access pages, the journal page, and Crossref. Saturday status tracking: MulFCoder updated from 已录用/会议 to 已发表/会议 ICML 2026 (PMLR 306, published 2026-09-29); SELFPro v2 (2026-12-17) differs from v1 only in the version stamp. 2026-12-19 Saturday status recheck (about 09:20 Asia/Shanghai): Vector Graphics Generation survey updated from 已录用 IEEE TVCG to 已发表 IEEE TVCG Early Access (IEEE Xplore early access, online 2026-12-16, volume PP); other preprint and accepted entries unchanged. 2026-12-22: added 3 papers listed in the Monday 21 December 2026 arXiv announcement (posted 2026-12-18 UTC): IterUI, DiffBench, ExecWorld (核心). Verified from arXiv abs pages, arXiv API, and HTML versions. 2026-12-25: added 8 papers listed in the Thursday 24 December 2026 arXiv announcement (posted 2026-12-23 UTC): WebsiteBench, The Harness, Code2Object, Video Editing is a Coding Problem, Visual Coding survey (核心); StreamRender-H3, ERP-JEPA, Memory as Program (启发). Verified from arXiv abs pages, PDF first pages, and HTML.",
+  "source_note": "Verified from arXiv abs pages, ACL Anthology, PMLR, RSS 2025 site, conference comments, and COLM 2025 accepted-papers page (2026-12-12). Institutions marked 未核实 when not clearly listed. Prior entries retained; added papers listed in the Friday 11 December 2026 arXiv announcement. Saturday 2026-12-12 status tracking verified publication/acceptance for Video2Code (EMNLP 2026), UIBenchKit (ASE 2026), Code2World (NeurIPS 2026), CoAct-1 (ICLR 2026), Magma (CVPR 2025), pi0.5 (CoRL 2025 / PMLR 305), M2-Coder (ICML 2026), and Beyond NL2Code (TMLR August 2026). 2026-12-15: added 6 papers listed in the Monday 14 December 2026 arXiv announcement (posted 2026-12-11): SCHetch, LedgerSVG, GenByCode, DraftCAD-Bench (核心); DashWorld, CoWISE (启发). Verified from arXiv abs pages and PDF first pages. 2026-12-16: added 8 papers listed in the Tuesday 15 December 2026 arXiv announcement: Code-as-VAE, 4DCodeArena, Procedural VFX Generation with AI Agents, SeeFixBench, Dust, ArtiLogic, CAESR-Bench (核心); JiT-World (启发). Also backfilled 2 earlier papers whose COLM 2026 proceedings records were registered in Crossref on 2026-12-15 and were not previously listed: FronTalk (arXiv 2025-12-05) and OpusAnimation (arXiv 2025-10-02). Verified from arXiv abs pages, HTML/PDF first pages, and Crossref. 2026-12-17: added 7 papers listed in the Wednesday 16 December 2026 arXiv announcement (posted 2026-12-14 to 2026-12-15): DraftForge, SELFPro, Unlimited SVG, MATE-CAD, Design2Real, NumCAD (核心); CSVR (启发). Also backfilled Raven (arXiv 2612.23051), posted 2026-10-19 but first listed as a cs.HC new submission in the 2026-12-16 announcement. Verified from arXiv abs pages, PDF first pages, and arXiv API. 2026-12-18: added 6 papers listed in the Thursday 17 December 2026 arXiv announcement (posted 2026-12-15 to 2026-12-16): Image to Code to Image, BlueprintAgent v2, 3DSceneBench, WorldMax, Agentic Programming of Articulated Motion for Video Authoring and Editing (核心); AuraWorld (启发). Verified from arXiv abs pages and PDF first pages. BlueprintAgent v2 acceptance is from the arXiv comment. 2026-12-19: added 4 papers listed in the Friday 18 December 2026 arXiv announcement: Vector Graphics Generation survey (arXiv 2612.27804, posted 2026-12-17; previously deferred IEEE TVCG paper, now with abstract and Accepted by TVCG in the arXiv comment), DriveMirror, PromptMorph (cs.HC new submission; arXiv journal_ref gives the 2025 Springer FMA 2024 book chapter) (核心); UX-JEPA (启发). Also backfilled 6 earlier papers not previously listed: AI-Driven Web Design Automation review (Journal of Web Engineering, published 2026-12-16, Crossref registered 2026-12-17), and five CVPR 2026 papers whose Crossref records were registered on 2026-12-18: MM-ReCoder, GeoTikzBridge, CME-CAD, Widget2Code, DuetSVG. Verified from arXiv abs pages, PDF first pages, CVF open access pages, the journal page, and Crossref. Saturday status tracking: MulFCoder updated from 已录用/会议 to 已发表/会议 ICML 2026 (PMLR 306, published 2026-09-29); SELFPro v2 (2026-12-17) differs from v1 only in the version stamp. 2026-12-19 Saturday status recheck (about 09:20 Asia/Shanghai): Vector Graphics Generation survey updated from 已录用 IEEE TVCG to 已发表 IEEE TVCG Early Access (IEEE Xplore early access, online 2026-12-16, volume PP); other preprint and accepted entries unchanged. 2026-12-22: added 3 papers listed in the Monday 21 December 2026 arXiv announcement (posted 2026-12-18 UTC): IterUI, DiffBench, ExecWorld (核心). Verified from arXiv abs pages, arXiv API, and HTML versions. 2026-12-25: added 8 papers listed in the Thursday 24 December 2026 arXiv announcement (posted 2026-12-23 UTC): WebsiteBench, The Harness, Code2Object, Video Editing is a Coding Problem, Visual Coding survey (核心); StreamRender-H3, ERP-JEPA, Memory as Program (启发). Verified from arXiv abs pages, PDF first pages, and HTML. 2026-12-26: added 6 papers listed as new submissions in the Friday 25 December 2026 arXiv announcement: F3SVG, JunctionAgent, World2Code, 3DGameAgentBench, CADFlow (posted 2026-12-24); PlayForge (posted 2026-12-22, first listed in that announcement). Saturday status tracking found revisions but no acceptance or publication change requiring edits to existing entries.",
   "papers": [
+    {
+      "id": "f3svg-retrieval-svg",
+      "title": "Fetch, Frame, and Focus: Retrieval-Augmented Panoramic-Spotlight Memory for Scalable Vector Graphics Generation",
+      "date": "2026-12-24",
+      "date_display": "2026-12-24（预印本挂出；2026-12-25 arXiv 公告列出）；OpenAlex 记会议论文发表日期 2026-11-09（ACM MM 2026）",
+      "date_kind": "preprint_posted",
+      "status": "已发表/会议：ACM Multimedia 2026（arXiv comment 与 journal_ref）",
+      "venue": "ACM Multimedia 2026 / Proceedings of the 34th ACM International Conference on Multimedia (MM '26), pp. 11662–11670",
+      "authors": "Qingman Wu, Hanhui Li, Xujie Zhang, Kun Xiang, Terry Jingchen Zhang, Xiaodan Liang",
+      "institutions": "Sun Yat-Sen University; Vector Institute",
+      "domain": "核心",
+      "tags": [
+        "核心",
+        "代码到视觉",
+        "SVG 生成",
+        "检索增强",
+        "文本到 SVG"
+      ],
+      "abstract_zh": "当前可缩放矢量图形（SVG）的自回归生成常常难以保持结构连贯性和几何保真度，导致部件遗漏、布局漂移和重复笔画。这一局限源于其纯文本条件解码器：它们直接从提示解码 SVG，而没有视觉参考。为此，我们提出 Fetch, Frame, and Focus（F³SVG），一种用于在文本到 SVG 生成中向解码器侧注入视觉引导的检索增强框架。具体而言，给定提示后，Fetch 通过基于 CLIP 的文本相似度检索相关参考 SVG，将每个参考分解为有序路径组，并提取场景 token 和细节 token。Frame 将场景 token 压缩为全景记忆（Panoramic Memory），提供持续的构图引导；Focus 则将细节 token 编码为聚光记忆（Spotlight Memory）槽位，保留各组特有的结构，并通过轻量的 token 条件路由器访问。两种记忆只注入冻结自回归解码器的后层，从而保持单次解码和骨干架构。此外，我们进行了系统消融，以确定如何把这些记忆模块接入 OmniSVG 等先进模型。在 MMSVGBench 上的大量实验表明，F³SVG 在各项质量指标上持续优于 OmniSVG，同时只增加 2.57 亿可训练参数（冻结的 76 亿参数骨干的 3.3%），并与 GPT-5.4 等闭源专有模型保持竞争力。这些结果表明，检索引导的记忆注入是一条有效、轻量且保持架构不变的路径，可提升自回归 SVG 生成。",
+      "notes": "代码到视觉 / 文本到 SVG：用检索到的参考 SVG 构造全景记忆和聚光记忆，注入冻结自回归解码器的后层，以改善结构连贯和几何保真。arXiv 评论与 journal_ref 写明发表于 ACM Multimedia 2026；OpenAlex 将该 DOI（10.1145/3767308.3836103）记为会议论文，发表日期 2026-11-09。ACM 页面本次返回验证页，未能直接打开。预印本于 2026-12-24 挂出，并由 2026-12-25 的 arXiv 公告首次列出，属于近期新公告，不是回溯补录。可与清单中的 DuetSVG、LedgerSVG、Unlimited SVG 和 Vector Graphics Generation 综述对照。正文和检索未找到该论文自己的开源仓库。",
+      "url": "https://arxiv.org/abs/2612.40242"
+    },
+    {
+      "id": "junctionagent-thin-walled-cad",
+      "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts",
+      "date": "2026-12-24",
+      "date_display": "2026-12-24（预印本挂出；2026-12-25 arXiv 公告列出）",
+      "date_kind": "preprint_posted",
+      "status": "预印本",
+      "venue": "预印本（arXiv）",
+      "authors": "Shaocong Dong, Xiangjun Gao, Lihe Ding, Ping Yin, Dan Xu",
+      "institutions": "The Hong Kong University of Science and Technology; The Chinese University of Hong Kong; Inspur Smart City Technology Co. Ltd",
+      "domain": "核心",
+      "tags": [
+        "核心",
+        "视觉到代码",
+        "CAD 代码生成",
+        "扫描到 CAD",
+        "编码智能体",
+        "基准"
+      ],
+      "abstract_zh": "编码智能体已经能够为三维扫描写出可编辑的 CAD 程序，但在薄壁零件上，它们往往整体形状正确、连接处却出错：在壁、加强筋和凸台相交的地方，圆角仍是尖的，加强筋没有接到壁上，角撑也会缺失。这类错误几乎不改变 IoU 或 Chamfer 距离，因此智能体和标准基准都看不到它们。JunctionAgent 让智能体逐个连接处复查模型，并为复查提供连接处证据：一个无需训练的工具沿接缝切开候选模型的每个连接处，与扫描比较，并对每个连接处返回一个判定，同时说明扫描在何处无法作出判断。为衡量效果，我们构建了 TWJ：带有真实连接处标注的薄壁零件、虚拟扫描仪，以及经过验证的连接处指标。在事先固定的配对检验中，JunctionAgent 在 112 个测试零件上比前沿编码智能体少 65% 的连接处错误（从 615 降到 217），并把没有连接处错误的模型比例从 75% 提高到 86%，运行时间相近；现有重建方法约为 1%。这一收益在新零件上，以及在方法冻结之后才写出的九个零件族上得到复现。对照实验区分了各组成部分：通用测量工具没有带来可检测的收益，复查消除了错误，而证据使自行复查的智能体运行时间减少四分之一。这类智能体在连接处缺少的既不是技能也不是工具，而是指出其反馈盲区的提示。",
+      "notes": "视觉到代码 / 扫描到 CAD：编码智能体根据部分三维扫描写出可编辑 CadQuery 程序，JunctionAgent 逐连接处复查，并用截面证据指出全局几何指标看不到的连接错误。作者报告在 112 个测试零件上连接处错误减少 65%，无连接处错误的模型比例从 75% 提高到 86%。与清单中的 DraftCAD-Bench、MATE-CAD、NumCAD 同属 CAD 程序生成，但关注薄壁零件连接处，而不是整体形状或装配关系。项目页：https://wrmwcad.github.io/ 。项目页有代码许可说明，但没有指向该论文自己的 GitHub 或 Hugging Face 仓库；检索也未找到可核对的开源仓库。",
+      "url": "https://arxiv.org/abs/2612.40423"
+    },
+    {
+      "id": "world2code-video-code-world",
+      "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+      "date": "2026-12-24",
+      "date_display": "2026-12-24（预印本挂出；2026-12-25 arXiv 公告列出）",
+      "date_kind": "preprint_posted",
+      "status": "预印本",
+      "venue": "预印本（arXiv）",
+      "authors": "Xuechen Wang, Yangguang Zhang, Yanming Yang, Bingshan Hu, Wenguan Wang, Weiwei Xu, Chi Zhang",
+      "institutions": "AGI Lab, Westlake University; Zhejiang University",
+      "domain": "核心",
+      "tags": [
+        "核心",
+        "视频到代码",
+        "代码世界模型",
+        "代码到视觉",
+        "三维场景"
+      ],
+      "abstract_zh": "视频世界模型利用视频扩散模型生成动态、可交互的虚拟世界，但难以维持持久的世界状态和因果一致性。代码世界模型（CWM）通过可执行代码和显式三维代理来应对这些挑战。然而，它们依赖细致的几何代理，使复杂动态的建模成本很高，并常常把视频模型降为被动渲染器。我们提出 World2Code，一个把粗条件或自由生成的视频与逆代码世界建模结合起来的框架，以同时获得世界可控性和生成灵活性。核心想法是让视频模型负责世界创建和动态事件生成，同时用可执行代码维持持久状态并支配因果交互。从真实世界视频、粗条件视频或自由生成视频出发，World2Code 通过几何重建、语义推理和基于物理的验证，恢复一个具有可编辑物理属性、交互规则和自主智能体策略的可执行世界。在世界演化过程中，我们引入粗粒度事件代理，使视频模型能够合成复杂运动、交互和次级效应，而不必显式建模每个细节。受递归自我改进（RSI）启发，我们在视频生成与逆世界建模之间建立反馈回路，逐步把生成内容转化为可显式控制的世界状态。多个场景上的定性结果表明，World2Code 能把单目视频转化为支持自由探索、因果干预和丰富动态生成的可交互三维世界。",
+      "notes": "视频到代码：从真实、粗条件或自由生成的单目视频恢复可执行世界，代码维护空间结构、实体状态和交互规则，视频模型负责复杂动态的生成。作者给出的是多场景定性结果，摘要未报告定量基准。与清单中的 4DCodeArena、视频编辑场景程序同属从视频恢复可执行场景代码；与 CSVR、WorldDraft、StreamRender-H3 的差别在于这里强调从视频反推代码世界，而不是只让视频模型渲染代码状态。项目页：https://kevinwang363.github.io/World2Code/ 。GitHub 仓库 Westlake-AGI-Lab/World2Code 已公开六个演示世界和本地播放运行时，但 README 写明完整的 World2Code 智能体源码即将发布。",
+      "url": "https://arxiv.org/abs/2612.41084"
+    },
+    {
+      "id": "3dgameagentbench",
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "date": "2026-12-24",
+      "date_display": "2026-12-24（预印本挂出；2026-12-25 arXiv 公告列出）",
+      "date_kind": "preprint_posted",
+      "status": "预印本",
+      "venue": "预印本（arXiv）",
+      "authors": "Yuanhang Xiao, Weijia Zhang, Qiyi Wang, Dongming Zhang, Zetao Lian, Ruiqi Chen, Yuhang Tian, Haozhe Wang, Haotian Ren, Honglin Lin, Huanxuan Liao, Zichen Xu, Xiatao Sun, Shuo Lu, Yunyi Yang, Juanxi Tian, Runkun Chen, Liyang Li, Jianyong Xia, Guangyue Peng, Cheng Yang, Fanjunduo Wei, Shijie Guo, Ellis Xu, Qiuhe Hong, Yanjie Liang, Chenxin Li, Ming Xu, Shubo Li, Zequn Xie, Haoyang Zhang, Guanyu Jiang, Qiliang Liang, Shuwen Xu, Haodong Li, Zhenheng Tang, Yanjun Zhao, Hao Wang, Xianpan Zhou, Dubing Chen, Zihan Wang, Weijie Wang, Pyuyi Chufeng Huang, Yifan Zhou, Hongbo Wang, Tianfu Wang, Hongshan Lin, Junwei He, Jianye Pang, Junyi Zhu, Yunhao Zhuang, Zenghao Guan, Wei Feng, Chunji Lv, Songhan Zuo, Xinyi Huang, Yuchen Li, Xiuyuan Zhu, Zihao Ji, Muzhen Cai, Siyuan Liang, Yuan Liu, Hao Wang, Haoning Xu, Xuanyi Liu, Junlong Li, Wenkui Yang, Yuzhe Zhang, Liyang Gao, Quan He, Siyuan Qiu, Juntao Li, Yupu Wang, Meng Liu, Ziyi Guo, Dehan Li, Jun Feng, Xiao Cui, Chenyue Wang, Junhao Shi, Bizhe Bai, Dongyang Chen, Jialin Zhang, Yuzheng Xu, Yifan Jiang, Jiehang Zhong, Diandian Zhang, Donghao Zhou, Yanzhe Liang, Chen Huang, Yucong Sun, Haojie Hu, Youxin Jiang",
+      "institutions": "The Chinese University of Hong Kong; Yale University; Nanjing University; Independent Researcher; University of Michigan, Ann Arbor; Beijing Institute of Technology; Hong Kong University of Science and Technology; Beijing University of Posts and Telecommunications; Shanghai Jiao Tong University; Institute of Automation, Chinese Academy of Sciences; The Chinese University of Hong Kong, Shenzhen; Sun Yat-sen University; Nanyang Technological University; Carnegie Mellon University; Zhejiang University; Southeast University; Peking University; The Hong Kong University of Science and Technology, Guangzhou; Tencent; Shandong University; University of Chinese Academy of Sciences; Xi’an Jiaotong University; City University of Hong Kong; University of Macau; Northeastern University, China; Sichuan University; Columbia University; Tsinghua University; Fudan University; Rezona Lab; Harbin Institute of Technology; The University of Hong Kong; Beihang University; The Hong Kong Polytechnic University; Duke University; Huazhong University of Science and Technology; South China University of Technology; University of Science and Technology of China; Shanghai Innovation Institute",
+      "domain": "核心",
+      "tags": [
+        "核心",
+        "代码到视觉",
+        "游戏生成",
+        "编码智能体",
+        "基准",
+        "多轮需求"
+      ],
+      "abstract_zh": "编码智能体现在已经能够把自然语言描述变成可玩的三维游戏。在多轮对话中，用户会加入新需求，并修改或撤回先前的需求。只测试最新请求，可能漏掉被破坏的功能。若复用所有先前测试，又可能惩罚用户要求的变更。我们提出 3DGameAgentBench，一个跟踪 65 个基于浏览器的三维游戏、共 529 条用户请求的基准。对每个保存的构建，请求历史决定要测试哪些行为，以及每项测试应期望什么。我们按交付的游戏给智能体排序，并在各构建上回放选定测试，以判断失败最早出现在何时，以及被要求的变更是否持续保留。在 25 种智能体配置中，加入对仍然有效的早期需求的测试后，前两名互换了位置。我们用早期测试和最后一轮测试评估了 1,525 个构建。在通过全部最后一轮测试的 53 个构建中，有 25 个至少未通过一项早期测试。在另一项包含 19 次规则变更的研究中，76 次运行里有 72 次在新规则生效时满足该规则。这 72 次在此后直到交付的每次检查中都满足该规则。",
+      "notes": "代码到视觉 / 可玩三维游戏：编码智能体根据多轮自然语言需求编写浏览器三维游戏。作者把这类工作放在视觉编码中，与网页界面和三维场景并列。基准按请求历史决定仍应保留的行为，而不是只看最后一轮。作者报告：通过全部最后一轮测试的 53 个构建中，有 25 个至少失败一项早期测试。输入是文本需求，评测对象是可玩的视觉交互程序，因此不按普通纯文本代码生成收录。与 FrontierAnimation 同属编码智能体生成动态视觉内容。项目页：https://3dgameagentbench.github.io/ 。",
+      "url": "https://arxiv.org/abs/2612.41291"
+    },
+    {
+      "id": "cadflow-professional-cad",
+      "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+      "date": "2026-12-24",
+      "date_display": "2026-12-24（预印本挂出；2026-12-25 arXiv 公告列出）",
+      "date_kind": "preprint_posted",
+      "status": "预印本",
+      "venue": "预印本（arXiv）",
+      "authors": "Yuchi Wang, Xinyu Fang, Rongyao Fang, Tiancheng Gu, Weihao Yu, Xilin Wei, Yizhou Wang, Dayiheng Liu, Hongsheng Li, Shuai Bai",
+      "institutions": "MMLab, CUHK; Alibaba Token Foundry; Zhejiang University; University of Sydney; Chinese University of Hong Kong; Fudan University",
+      "domain": "核心",
+      "tags": [
+        "核心",
+        "视觉到代码",
+        "CAD",
+        "多模态智能体",
+        "基准",
+        "工具调用"
+      ],
+      "abstract_zh": "多模态大语言模型正越来越多地作为智能体承担专业工作，因此有必要评估其能力提升是否转化为对传统上由人类专家完成的工作流的可靠完成。我们通过计算机辅助设计（CAD）研究这一问题。CAD 是一个有代表性的生产力领域，要求视觉空间推理和长程工具使用，同时提供可用于可靠评估的显式约束。然而，现有 CAD 基准大多关注简单零件和孤立操作，完整的专业工作流仍缺少探索。因此我们提出 CADFlow，一个包含 130 项专业 CAD 任务的基准，覆盖从机械设计和建筑设计到电路与 PCB 设计的五个领域。每项任务把详细工程说明与图纸、规格和已有原生 CAD 项目等异构材料配对，要求智能体在原生 CAD 环境中协调相互依赖的操作，交付连贯的设计。为评估这些开放式交付物，我们把对显式约束的程序化检查与独立智能体检查结合起来，分别对功能正确性、工程质量和视觉质量打分。在十二个前沿（多模态）大语言模型上的实验表明，即使最强的智能体也只得到 71.93/100，而且大多数得分低于 50。当前模型常常能够构造看似合理的基本几何，但难以在长程工作流中保持连贯，也难以满足专业装配和制造要求。",
+      "notes": "视觉/图示到 CAD：任务输入包括工程说明、图纸、规格和已有原生 CAD 项目；智能体通过 MCP 工具和代码执行，在 FreeCAD 或 KiCad 中完成创建、编辑和装配，交付原生 CAD 项目。作者报告最强智能体 71.93/100，十二个模型中多数低于 50。与 DraftForge、DraftCAD-Bench 同属 CAD 生成评测，但覆盖跨阶段的专业工作流，而不只是从图纸生成单个零件。项目页：https://cadflowbench.github.io/ 。",
+      "url": "https://arxiv.org/abs/2612.41332"
+    },
     {
       "id": "websitebench-browser-rebuild",
       "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
@@ -182,6 +295,29 @@
       "abstract_zh": "记忆使 LLM 智能体能够把过去交互中的经验带到新情境中，先前的成功和失败可以影响其决策。然而许多系统把检索到的记忆作为上下文提供，其对动作选择的影响留给模型自行解释。以这种方式使用的记忆仍然只是建议，提示该做什么，而不明确决定动作是否可采纳或候选动作的价值。我们提出 Memory as Program（MemAP），一个用由累积经验配置的可执行程序来表达智能体控制策略的框架。MemAP 通过可编程的符号接口暴露记忆轨迹，使可执行程序能够比较其决策上下文并使用相应反馈。执行过程中，这些程序检索可迁移的经验，计算基于回报的动作价值，并施加可采纳性约束；当回报支持不足时，用新颖性引导探索。交互反馈更新 MemAP 的程序状态，修正已存经验适用的位置及其对后续决策的影响，同时保持程序定义不变。在 WebArena 上，MemAP 使用 GPT-4o 达到 61.9% 的成功率，在总体成功率上超过所评估的基于记忆的基线，使用 GPT-5 时达到 68.7%。消融还表明，执行同一经验优于把经验作为上下文复用，程序状态适应进一步提升成功率。随着记忆增长，MemAP 也能更好地保持可迁移先例的检索，在最大测试规模上达到 A-MEM 两倍的 Hit@5，并在留出的真实网站上复用固定的源站点记忆，成功率和成功轨迹长度均优于 A-MEM。代码见 https://github.com/MemoryAsProgram/MemAP-code。",
       "notes": "【启发·智能体/记忆】作者结论：把经验写成可执行程序来约束动作，优于把记忆仅作为上下文重读；在 WebArena 上优于所比较的记忆基线，包括 A-MEM。合理推断：截图到代码、网页重建等多轮视觉修改可以把失败轨迹和修复规则写成可执行约束，而不只是检索文本笔记。待验证假设：在视觉反馈驱动的 UI 代码修改中，执行式记忆是否比上下文记忆更能减少重复错误。论文给出的代码仓库已打开，README 写明目前只有框架骨架，函数体抛出 NotImplementedError，提示词和内部辅助函数未包含，因此不记为已开源。",
       "url": "https://arxiv.org/abs/2612.38570"
+    },
+    {
+      "id": "playforge-game-creation",
+      "title": "PlayForge: Test-Time Training of Multimodal Agents for End-to-End Game Creation",
+      "date": "2026-12-22",
+      "date_display": "2026-12-22（预印本挂出；2026-12-25 arXiv 公告列为新提交）",
+      "date_kind": "preprint_posted",
+      "status": "预印本",
+      "venue": "预印本（arXiv）",
+      "authors": "Zheng Zhang, Qi Chai, Yibo Gu, Yezhang Huang, Lu Yang, Zixun Sun, Hao Wang",
+      "institutions": "The Hong Kong University of Science and Technology (Guangzhou); Tencent; Shenzhen University; Nanjing University",
+      "domain": "核心",
+      "tags": [
+        "核心",
+        "代码到视觉",
+        "游戏生成",
+        "视觉软件修复",
+        "多模态智能体",
+        "测试时训练"
+      ],
+      "abstract_zh": "大语言模型（LLM）智能体在自动游戏创作上已显示出较强潜力。然而，现有方法大多依赖提示驱动的多智能体流水线，视觉感知固定、审查顺序固定，或者只在部署前训练静态策略。面对未见过的游戏，即使是前沿编码循环，也难以在不消耗大量 token 预算的情况下，从很长的试玩视频中定位短暂的视觉缺陷，并且常常在盲目的多轮修复中破坏原本可用的功能。为克服这些限制，我们提出 PlayForge，一个面向二维和三维环境端到端游戏创作的在线测试时训练框架。从由试玩引导的初始构建出发，PlayRoute 在轻量的 3B 激活本地选择器上做在线 MoE 路由训练，只根据智能体检查轨迹更新 0.06% 的门控权重，以提取诊断帧。随后，ReWire 在可学习的带属性审查图上做回放奖励的拓扑优化，调整模态连接、保留指令和本地 Python 工具，同时避免功能回退。在 GameCraft-Bench、检索日志、多个 LLM 骨干，以及使用 GPT-6.2-Astra 的三维任务上的大量实验表明，PlayForge 在单次验证中超过多轮无引导编码基线，同时将验收验证 token 减少 27.5%，将多模态验证流量减少 20.3%。",
+      "notes": "代码到视觉 / 游戏创作与视觉修复：编码智能体生成游戏，并根据试玩视频中的视觉缺陷修复代码。PlayRoute 用测试时训练选择诊断帧，ReWire 调整审查流程，以减少漏看视觉缺陷和修复时破坏已有功能。作者报告单次验证超过多轮无引导编码基线。预印本于 2026-12-22 挂出，但首次出现在 Friday, 25 December 2026 的 arXiv 新提交列表中，因此属于近期新公告，不是清单此前漏收的回溯补录。项目页：https://3dagentworld.github.io/PlayForge/ 。",
+      "url": "https://arxiv.org/abs/2612.40781"
     },
     {
       "id": "tasteslides-aesthetic-slide-generation",
